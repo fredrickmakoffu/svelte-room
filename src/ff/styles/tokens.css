@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+
+:root{
+/* Ink + warm paper */
+--black:oklch(0.16 0 0);--white:oklch(0.97 0.018 85);--grey-100:oklch(0.915 0.025 80);--grey-300:oklch(0.82 0.03 75);--grey-600:oklch(0.42 0.02 70);
+/* Two accents: acid = state/focus, warm = object colour */
+--acid:oklch(0.92 0.21 125);--acid-700:oklch(0.62 0.15 125);--warm:oklch(0.66 0.18 35);
+/* Semantic */
+--bg:var(--white);--surface:var(--white);--surface-alt:var(--grey-100);--fg:var(--black);--fg-muted:var(--grey-600);--line:var(--black);--grid-line:var(--grey-100);
+--accent:var(--acid);--accent-2:var(--warm);--on-warm:var(--white);--on-accent:var(--black);--inverse-bg:var(--black);--inverse-fg:var(--acid);
+--scrim:oklch(0.16 0 0 / .82);--night:oklch(0.12 0 0 / .86);
+
+/* Typography */
+--font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+--font-display:var(--font-mono);--font-body:var(--font-mono);
+--fs-xs:11px;--fs-sm:13px;--fs-md:15px;--fs-lg:18px;--fs-xl:26px;--fs-2xl:40px;--fs-3xl:64px;
+--fw-regular:400;--fw-medium:500;--fw-bold:700;--fw-black:800;
+--lh-tight:1.1;--lh-body:1.55;
+--ls-display:-0.04em;--ls-label:0.02em;
+
+/* Spacing */
+--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+--border:2px;--border-thin:1px;--grid:40px;
+--radius:6px;--radius-lg:10px;--radius-round:50%;
+/* Room stage — fixed design size, scaled to fit (or panned on narrow screens) */
+--stage-w:1600px;--stage-h:900px;--wall-h:720px;
+
+/* Effects: hard offset shadows only */
+--shadow-1:3px 3px 0 var(--black);--shadow-2:4px 4px 0 var(--black);--shadow-3:6px 6px 0 var(--black);
+--shadow-accent:10px 10px 0 var(--acid);
+--outline:var(--border) solid var(--line);
+--grid-bg:linear-gradient(var(--grid-line) 1px,transparent 1px) 0 0/var(--grid) var(--grid),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px) 0 0/var(--grid) var(--grid);
+
+/* Motion */
+--dur-snap:120ms;--dur-ui:300ms;--dur-scene:640ms;--beat:4s;
+--ease-snap:cubic-bezier(.2,0,0,1);--ease-out:cubic-bezier(.22,1,.36,1);--ease-bounce:cubic-bezier(.3,1.35,.5,1);
+--hover-shift:translate(-4px,-4px);--press-shift:translate(3px,3px);
+}
+@keyframes ff-pop{from{opacity:0;transform:translate(6px,6px)}to{opacity:1;transform:none}}
+@keyframes ff-blink{50%{opacity:0}}

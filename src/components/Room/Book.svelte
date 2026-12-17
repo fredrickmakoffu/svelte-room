@@ -5,11 +5,11 @@
   export let width = "auto";
 
   function handleHover() {
-    selectedBook.set({ title, tagline, points });
+    selectedBook.set({ title, tagline, points, background_color });
   }
 
   function handleClick() {
-    selectedBook.set({ title, tagline, points });
+    selectedBook.set({ title, tagline, points, background_color });
     openBook.set(true);
   }
 </script>

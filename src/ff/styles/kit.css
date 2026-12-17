@@ -1,0 +1,6 @@
+html,body{margin:0;height:100%;background:var(--black)}*{box-sizing:border-box}
+.ff-app{position:fixed;inset:0}
+.viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.viewport.pan{display:block;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.viewport.pan::-webkit-scrollbar{display:none}
+.holder{position:relative;flex:none;overflow:hidden}
+.holder.fit{border-radius:var(--radius-lg);outline:2px solid var(--acid)}
