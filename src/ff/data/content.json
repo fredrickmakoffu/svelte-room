@@ -1,0 +1,1591 @@
+{
+  "_meta": {
+    "version": 2,
+    "updated": "2026-12-17",
+    "purpose": "Single source of truth for all site content. Every section is filled here first, then components read from it.",
+    "notes": [
+      "work[] entries follow the 'book' format: a factual spine (company, role, period, employmentType, location, stack, highlights) plus a personal story (whatIDid, howItFelt, whatILearned, howItChangedMe).",
+      "Work facts now match Fredrick's LinkedIn experience section verbatim (pasted 2026-12-17). Narrative fields are intentionally blank until Fredrick narrates each role.",
+      "SunCulture has no description on LinkedIn; its highlights/summary are carried over from the older Shelf.json resume and should be confirmed/narrated."
+    ]
+  },
+  "profile": {
+    "name": "Fredrick Makoffu",
+    "handle": "fredrickmakoffu",
+    "brand": "FRED.OS",
+    "roomSign": "The.Room",
+    "headline": "I write code. I record music. I create stories. Ever the curious one.",
+    "location": "Nairobi, Kenya",
+    "languages": [
+      "English"
+    ],
+    "bio": "",
+    "status": "building stuff with Vue.js and Laravel as I learn Rust"
+  },
+  "contact": {
+    "email": "hello@cmonfred.wtf",
+    "emailAlt": "fredrickmakoffu@gmail.com",
+    "github": "https://github.com/fredrickmakoffu",
+    "linkedin": "",
+    "soundcloud": "",
+    "website": "https://findfred.online/",
+    "location": "Nairobi, Kenya"
+  },
+  "stack": [
+    "Laravel",
+    "PHP",
+    "Vue.js",
+    "JavaScript",
+    "Svelte",
+    "Vite",
+    "PWA",
+    "HTML/CSS",
+    "MySQL",
+    "Linux",
+    "Rust (learning)"
+  ],
+  "work": [
+    {
+      "id": "sunculture",
+      "company": "SunCulture",
+      "role": "Senior Software Engineer",
+      "employmentType": "Full-time",
+      "start": "2025-11",
+      "end": "present",
+      "period": "Nov 2025 - Present · 1 yr 2 mos",
+      "bookTitle": "2025 - Now",
+      "location": "Nairobi County, Kenya",
+      "mode": "Hybrid",
+      "tagline": "Senior Software Engineer @ SunCulture",
+      "summary": "One year in, growing from senior engineer into people manager of three or four — having the most fun building AI-enabled products for farmers, mobile apps, and a team that cares about what users actually see.",
+      "whatIDid": "Most of my week is still hands-on — roughly 65–70% building, and 30–35% the rest of what it takes to own a product: choosing what to work on, moving across teams that run at very different cadences, and helping shape where the projects and products are going. I'm also slowly stepping into people management, leading a team of three to four. The work I'm proudest of is AI-enabled products for farmers — figuring out how AI can genuinely help someone, where a simple chat box hides a lot of complexity, and how the new UX is shifting from building components to crafting the language, the replies, and the UI elements we hand back to the user. I've also been building mobile apps, and we've been leaning hard into AI-assisted development end-to-end — from the design work through to building — cascading that discipline down to the team.",
+      "howItFelt": "SunCulture is the definition of growth for me. I walked in knowing I'd be tested and willing to be tested — I just didn't know how much. It's been a lot of learning, and honestly a lot of faith: I took a gamble on starting with AI when I wasn't fully sure about it, because it felt like the future, and I'm glad I did. It's also the first time I've led and guided other people. Having teammates who put their own effort in and make the work better — with me there to guide them and help where they need it — has been very cool. And the most fun has been building AI-enabled products — trying to answer the hard question of how AI can actually be useful to a farmer: how to be helpful, reliable, and trustworthy, how to recommend things without turning into advertising, how to give responses farmers can use every day while preventing ones that could harm them. There's still so much that's open, and I love that we're trying to figure it out. I think we landed on intelligent UI around the time the big AI products started shipping it, and I'm really proud of that. Mobile apps have been a close second — the UX, distribution, and user behaviour are so different from web, and there's so much more care for small details. The experience you can build on mobile feels much more personal. Having leaders who push us on proper UX — on what the user sees, and more importantly what they don't see — has made all of this better.",
+      "whatILearned": "Not just how to do the things in front of me, but how to choose what to do: how to prioritise the important work, work across multiple teams with different rhythms and problems, slow down, ask questions, and involve other people in the process. And then there's product development in the age of AI — turning probabilistic outcomes into deterministic ones. That takes robust code, a lot of testing, and many hours redoing features the AI didn't get right the first time. It's also taught me to avoid the easy failure: shipping something without even looking at it just because it's easy. And that subtraction is part of product — deciding what not to show matters as much as what the user can do. With AI, it's not just what the user can do; it's what's valuable, what actually adds value, and how we keep track of that with our own analytics so the right people have visibility and can act on it.",
+      "howItChangedMe": "It's turning me into someone who builds through other people, not just beside them — a senior engineer learning to be a people manager. I care more about quality now, not less: we move faster with AI, but deliberately, because the focus is on quality first. I think the quality of my work has gone up, the culture is very high, and I've ended up building a product that feels like the refinement I'd been looking for — one where we're as concerned about what the user should do and what adds value as about what's technically possible.",
+      "highlights": [
+        "Hands-on senior engineer — most of my time is still building, while slowly stepping into people management for a team of 3–4",
+        "Building AI-enabled products for farmers: helpful, trustworthy responses, safe recommendations, intelligent UI, and a simple chat box hiding deep complexity",
+        "Building mobile apps where UX, distribution, and user behaviour are fundamentally different from web — and the experience can feel much more personal",
+        "Choosing what matters: prioritising high-impact work and coordinating across teams with very different cadences and problems",
+        "Running AI-assisted development end-to-end — turning probabilistic output into robust, tested features, and avoiding the easy failure of shipping without looking",
+        "Designing for subtraction and value: deciding what users shouldn't see, and tracking what actually adds value with analytics"
+      ],
+      "stack": [
+        "JavaScript",
+        "PHP",
+        "Laravel",
+        "Vue.js",
+        "Svelte",
+        "MySQL",
+        "AWS",
+        "Azure",
+        "AI-assisted development"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "warm",
+        "w": 56,
+        "h": 182
+      },
+      "spine": "SUN CULTURE"
+    },
+    {
+      "id": "solutech",
+      "company": "Solutech Limited",
+      "role": "Back End Developer",
+      "employmentType": "Full-time",
+      "start": "2022-04",
+      "end": "2025-12",
+      "period": "Apr 2022 - Dec 2025 · 3 yrs 9 mos",
+      "bookTitle": "2022 - 2025",
+      "location": "Nairobi County, Kenya",
+      "mode": "On-site",
+      "tagline": "Back End Developer @ Solutech",
+      "summary": "Nearly four years at a small, bootstrapped sales-automation company during its expansion — where I unlearned 'just ship features' and became a curious, collaborative product engineer.",
+      "whatIDid": "Solutech was a sales-automation product — software around how people sell, many applications rolled into one. I worked across it: building and maintaining back-end APIs in Laravel, building the reporting dashboard that gave customers global visibility across everything they sold (making it faster and clearer), and building subscription billing across three or four systems — figuring out how to offer credits and payments for AI-enabled services. I also worked on an AI-facing product where we fed Gemini documents, processed them, and digested the results back through the system. Early on there was a lot of hand-holding from the CEO; over time the work was shaped by what project managers noted was needed, and I contributed to that too.",
+      "howItFelt": "I joined as a feature pusher — I thought my job was to be handed a document, implement it, and move on to the next thing, because that's what my previous jobs had taught me. It was actually pretty disappointing at first, because they expected more from me. Solutech was a smaller company, about 50 people when I left, bootstrapped for seven or eight years, with people who genuinely loved the product and growth that came purely through referrals. They had cash and were starting to expand, and I got to be part of that expansion — which was unbelievable to be in. In real time we had to change how we thought about delivering product, and I had to change with it. I'm really proud of the dashboard work — thinking through the value of every single item on it — and of the billing work, which we did across several systems, very compressed and without much of a roadmap. I was very happy with it. I made a lot of friends there, and I came to really appreciate the customer support people — how extensive their work is, how much support they need for success to happen, and how important it is for leadership to understand that. It's also the first place I started thinking about leadership myself: whether I'd build something of my own or do that with someone else, something like Solutech. Their leadership was growing in maturity — a testament to them, absolutely, and also a testament to a company moving so fast that its leadership is struggling to catch up. It's a sign of success, and every year part of their process was to grow themselves.",
+      "whatILearned": "A lot of the learning at Solutech was that you have to be extremely curious as a product person — a lot of the work is beyond the coding. You go talk to people, figure out what's important to them, build it fast, get feedback quickly, and iterate. That's how my ability to make products really good grew. I also learned that a successful product often means building other systems on top of it — and that the craft is in how you manage features versus bugs, change requests, and scope changes from clients; how you hold meetings that are frequent enough to keep people in the loop but not so frequent that they think you're the only one who should be carrying everything; how you communicate progress to the rest of the teams; and how you work with customer support so the people who need to know actually know what's going on. Initiative matters, too — knowing when to ask for forgiveness rather than permission. Even when I left I don't think they'd struck the balance of what engineering work was most valuable, or how to balance innovation with existing stability. Those are questions I had to ask myself while I was there, and they made me a lot more mature about what it takes for things to happen — and about what scaling actually looks like.",
+      "howItChangedMe": "It changed what I think my job is. I stopped believing I was there to ship features and started seeing myself as someone who asks what the product does for a customer, questions the document, and pushes for the right thing to be built. Solutech is where I learned to be curious, collaborative, and ambitious — and where I started thinking about leadership, about support as part of the product, and about maturity as something a person and a company grow into. The version of me that showed up at SunCulture ready to be tested was shaped here.",
+      "highlights": [
+        "Back-end APIs in Laravel for a multi-application sales-automation platform",
+        "Rebuilt the customer-facing reporting dashboard for global visibility — faster, clearer, and designed around the value of every item",
+        "Built subscription billing and AI-credit payment flows across three or four systems, compressed and with no roadmap",
+        "Built an AI-facing product that ingested documents through Gemini and digested the results back through the system",
+        "Unlearned 'just ship features': talked to people, figured out what mattered, built fast, got feedback, iterated",
+        "Learned product operations: features vs bugs, client scope changes, meeting cadence, cross-team comms, and customer support",
+        "Started thinking about leadership, scale, and balancing innovation with stability"
+      ],
+      "stack": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Vue.js",
+        "Gemini"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "ink",
+        "w": 54,
+        "h": 176
+      },
+      "spine": "SOLUTECH"
+    },
+    {
+      "id": "mpost",
+      "company": "MPost",
+      "role": "Lead Developer",
+      "employmentType": "Full-time",
+      "start": "2021-02",
+      "end": "2021-08",
+      "period": "Feb 2021 - Aug 2021 · 7 mos",
+      "bookTitle": "2021",
+      "location": "Nairobi County, Kenya",
+      "mode": "",
+      "tagline": "Lead Developer @ MPost",
+      "summary": "Seven months of extremes: the most ownership and trust I've ever felt, the first mobile app I ever built — and a front-row lesson in how bad leadership can burn a good idea and good people.",
+      "whatIDid": "We built a delivery app in about a month, then the supporting features the next month — enough to tell the Postal Corporation of Kenya we had something, get users onboarding, and start fixing bugs as they came in. We shipped the way good products are shipped: V1 was ugly, V4 was beautiful, driven by real user engagement. I built a few systems to manage internal processes, the corporate websites for MPost and Taz Technologies with Google Analytics wired in, and moved all MPost features onto Safaricom's Mini-App. It was the first mobile app and PWA I ever built. The PWA code was a mess, honestly, but the product was functional and robust, and we could keep changing it quickly.",
+      "howItFelt": "An incredible experience and a horrible experience at the same time. The team was unbelievable — I worked mostly with women for the first time, and it was really cool watching people jump from one role to another: people from telesales moving into product management and heading departments, innovation all the time. People genuinely felt ownership of the company, and leadership actually trusted that ownership. If you had a vision, you could go make it happen; a telesales person could shape how IT built product, and IT could shape how marketing worked. The company brought in someone who really understood how to get people to own the processes around them, and there was real euphoria — people even dressed up for the company. My CTO was extremely kind and a genuinely good leader. At one point an intern deleted a database and he came and apologised to her — that changed my worldview on what leadership can look like. He had every right to shout, but he took his time to teach her about subsystems, and he took time to teach me how to think through product decisions.",
+      "whatILearned": "The common startup story showed up too: financials and tax problems, cash-flow problems. We partnered with the Postal Corporation and earned through them, but payment took so long that paying employees in between became painful — and the CEO was not a trustworthy person; he used lies to obscure the timelines for getting paid. I lost money in that process. So I learned to be careful how you pick a startup: the idea was really good, but the leadership was really bad, and that determined my experience and everybody else's. The director was great at picking employees and building cohesion, then burned it all by not trusting the people he'd trusted and not giving them the information to make good decisions for themselves. By the time I left, the whole company was leaving — every department at the same time. But I gained a lot of information. And from my CTO I learned that a leader owns up, and that teaching beats shouting.",
+      "howItChangedMe": "It gave me my first real taste of owning a product end-to-end, and the first app that was truly mine in the world. It also made me clear-eyed about startups: talent and trust can make a team fly, and the wrong leader can undo all of it. I came out having lost money and gained a lot of information, and a lot more careful about who I build with.",
+      "highlights": [
+        "Built and shipped a delivery app in about a month, then kept shipping supporting features as real users onboarded and complained",
+        "First time building a mobile app and a PWA — messy code, robust product, fast iteration",
+        "Moved all MPost features onto Safaricom's Mini-App and built corporate sites with Google Analytics-led campaigns",
+        "Owned internal process systems and experienced real ownership and cross-team trust",
+        "Learned the startup lesson: good idea + bad leadership burns good people; lost money, gained a lot of information",
+        "Learned from a kind CTO that leadership owns up and teaches instead of shouting"
+      ],
+      "stack": [
+        "VueJS 3",
+        "PWA",
+        "Linux",
+        "Google Analytics"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "acid",
+        "w": 52,
+        "h": 168
+      },
+      "spine": "MPOST"
+    },
+    {
+      "id": "inshaka",
+      "company": "Inshaka",
+      "role": "Founder, Software Developer",
+      "employmentType": "Self-employed",
+      "start": "2019-02",
+      "end": "2021-02",
+      "period": "Feb 2019 - Feb 2021 · 2 yrs 1 mo",
+      "bookTitle": "2019 - 2021",
+      "location": "Nairobi County, Kenya",
+      "mode": "Hybrid",
+      "tagline": "Founder & Dev @ Inshaka",
+      "summary": "The true beginning of my career — taking a chance on myself, pivoting from hardware into software, and building a no-code platform for small businesses that taught me confidence, friendship, and what I can and can't control.",
+      "whatIDid": "I'd been working at Copycat — a good experience, but mostly hardware — and I knew I wanted to do software. Inshaka was my first active pivot into it, my chance on myself. I kept seeing medium-sized companies buy three, four, five or six different tools to manage a team of six or seven people, with no idea what to do with all of them. I thought I could bundle two, three or four applications into something small businesses could actually use, while keeping them flexible enough to build whatever they wanted. I built the platform on Laravel: forms were the primary way you created applications — forms created schemas, schemas could be tied together, and they appeared as forms. The next phase was giving forms actions: attach payments, emails, send SMS, so clients could do simple things, and then build reports. Clients used it to do very cool things. We built a retail product, a gym product, clinical management software for a clinic chain, a system for club management, and more. We connected the forms to smart meters so people could see their meters on their phones — that was very cool. We converted one company with around ten affiliated companies and worked as a subcontractor across them, moving around, talking to people, having interesting conversations about what benefit a product could bring. It was my first truly hands-on role: going to Kasarani with my own money, setting the software up on old Dell computers that didn't work, helping people get the computer working, and teaching them how everything fit together. Even as a subcontractor I had to talk to the developers too, working with a contracted startup to figure things out.",
+      "howItFelt": "I had planned for my money to last six months. It ran out much faster, and so many people didn't pay me — I took a net loss on that project. But I was in rooms I wasn't supposed to be in, doing things that are hard to do from a comfortable place: at seven, eight, nine in the evening, sitting with CEOs who had raised serious funding and people running companies much bigger than mine. It was an incredible chance to do incredible things. I didn't do everything I wanted to, but I gained so much confidence and self-esteem — trust in myself to get things done and to survive, because I wasn't sure I'd ever get a job that would let me do that. I made friends there who are still friends today. And I'm really proud of myself for that stretch — for taking a chance on myself and trying to build something new.",
+      "whatILearned": "I learned what I can control and what I can't. I learned to sit in rooms with people far more senior than me, ask questions, and figure out what a business actually needs before writing code. I learned that a good idea isn't enough if the market won't pay on time — and that building something people rely on means showing up at their office, with your own money, to make old computers work. The platform also taught me a product lesson I've carried since: it had a lot of things you could make, but we needed to start from one single industry and expand outward. It really helps to start from somewhere, build for one industry very well, and then grow.",
+      "howItChangedMe": "Inshaka is where I became a software person. It gave me the confidence to walk into any room and figure things out, and the self-esteem to take a chance on myself. It taught me what ambition feels like with your own money on the line, and it's still the reason I believe I can build things myself — or with other people who care.",
+      "highlights": [
+        "First active pivot into software after Copycat — me taking a chance on myself",
+        "Designed and built a no-code platform on Laravel where forms created schemas and could be wired to payments, emails, SMS, and reports",
+        "Built retail, gym, clinic management, club management, and smart-meter visibility products on top of the platform",
+        "Converted a client with around ten affiliated companies and worked as a subcontractor across them",
+        "First hands-on delivery: onsite setups on old Dell machines, training, and solving computer problems with my own money",
+        "Learned what I can and can't control — and that it's better to own one industry deeply before expanding",
+        "Gained confidence, self-esteem, and lasting friendships — and took a loss on unpaid work, but proved I could survive"
+      ],
+      "stack": [
+        "PHP",
+        "MySQL",
+        "Laravel",
+        "Vue.js"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "paper",
+        "w": 50,
+        "h": 164
+      },
+      "spine": "INSHAKA"
+    },
+    {
+      "id": "copycat",
+      "company": "Copycat Group",
+      "role": "Software Developer",
+      "employmentType": "Full-time",
+      "start": "2016-07",
+      "end": "2019-01",
+      "period": "Jul 2016 - Jan 2019 · 2 yrs 7 mos",
+      "roleNote": "Joined as an intern / management trainee; transitioned into Software Developer about a year later.",
+      "bookTitle": "2016 - 2019",
+      "location": "Nairobi, Kenya",
+      "mode": "",
+      "tagline": "Software Developer @ Copycat Group",
+      "summary": "Started on the hardware side of a reseller — boxes, installs, certifications — and found my way to software when a director noticed my mind was built for systems. Built a sales pipeline, internal tools, and a flexible approval system that planted the seed for Inshaka.",
+      "whatIDid": "Copycat was mostly a hardware reseller — boxes came in and went out: IBM, Oracle, that world. The work was installing and configuring products, and there wasn't really a way to train you into being a good engineer; it was exposure, plus a lot of certifications to stay certified. I was slow to that world, and honestly I hated it. Then one of the directors noticed my mind was geared more toward system design than hardware, asked me questions about software, and took a chance on me. Over the next two years I built a software replacement for the company's sales pipeline: salespeople filled in leads from the bottom, and it flowed all the way up to finance, where they filled in the details. I built a few other things too — around four pieces of software for different departments, all around internal process management. And I built a flexible approval system: the one we were using only allowed three approval levels and was rigid about it, so I built one where you could configure as many approvals as you wanted. I remember hitting 8,000 users and not knowing what to do next. That approval and forms idea is what later became Inshaka — I appreciated that a lot.",
+      "howItFelt": "It was a good experience, honestly. I hated the hardware-certification side, but it was cool being at a company where you were always learning, and I met cool people there — I don't speak to them at all anymore, but they were good people. The director taking a chance on me meant a lot. He also taught me how to think through problem solving: he'd ask if I understood something, and I'd just do what I'd been told to do without being able to explain it. He noticed that and started quietly feeding me systems thinking until it stuck — and it was very effective in changing me. I met him again this year and he remembers me extremely vaguely; he just can't place where he knows me from, which I find very funny.",
+      "whatILearned": "I learned that I'm a systems person, not a hardware person. I learned to build for real internal users — the pipeline went from salespeople to finance and people actually depended on it — and that flexible configuration beats rigid rules. I also got my first taste of scale at 8,000 users, and my first feeling of 'what now?' And from that director I learned to actually understand what I'm building instead of just executing instructions — to be able to explain the why, not just do the thing.",
+      "howItChangedMe": "Copycat is where I found out what I actually wanted to do. A director saw something in me before I saw it myself, and the approval system I built there became the seed of Inshaka, the company I started next. It's also where I learned that the right environment matters — being somewhere that actually trains you matters more than the title.",
+      "highlights": [
+        "Started in a hardware reseller world of boxes, installs, and certifications — and hated it, until a director noticed I was built for system design",
+        "Built a software replacement for the company's sales pipeline, from sales leads all the way to finance",
+        "Built around four internal process-management tools across different departments",
+        "Built a configurable approval system with unlimited approval levels where the old one was rigid — the seed that became Inshaka",
+        "Hit 8,000 users and learned what scale feels like (and what 'what now?' feels like)",
+        "Learned that training and environment matter more than the title"
+      ],
+      "stack": [
+        "PHP",
+        "MySQL"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "ink",
+        "w": 50,
+        "h": 166
+      },
+      "spine": "COPYCAT"
+    },
+    {
+      "id": "citam",
+      "company": "Christ Is The Answer Ministries (CITAM)",
+      "role": "Intern",
+      "employmentType": "Internship",
+      "start": "2015-04",
+      "end": "2015-06",
+      "period": "Apr 2015 - Jun 2015 · 3 mos",
+      "bookTitle": "2015",
+      "location": "Ngong, Kenya",
+      "mode": "",
+      "tagline": "Intern @ CITAM",
+      "summary": "Three months building a church youth social network on PHP and Elgg with a team of three — a little interest, a lot of guitar, and an early lesson that building the thing is easy; getting people to show up is hard.",
+      "whatIDid": "It was a three-month attachment internship. A team of three of us built a social network for the church on a piece of software called Elgg, with PHP underneath. After launch I helped with community building on the app — trying to get the youth in the group to connect and build friendships. Mostly, though, I played guitar with my friends and we used the place as our practice space. People would wander in once in a while — high school leavers who had just finished, mostly — and we'd jump in with them, talk, have fun, play games, stuff like that. When a university teacher came to check on the project, he was really excited that we were trying something different instead of just building a random clinic management system.",
+      "howItFelt": "It was fun, honestly. We got a little bit of interest, and then everything died down. Building the thing is hard, but getting people on board is harder — that part is kind of a championship. After we left, it slowly died down and got forgotten. So that's that.",
+      "whatILearned": "I learned that shipping is only half the job — adoption is the real test, and a social network with nobody on it doesn't work. I also learned that it's good to try something different; the university teacher's excitement stuck with me. And I got my first sense that community doesn't happen by accident.",
+      "howItChangedMe": "It taught me early that a product is only alive when people use it, and that's stayed with me since.",
+      "highlights": [
+        "Three-month attachment: built and deployed a PHP + Elgg social network for church youth with a team of three",
+        "Did community building after launch — and learned that getting people on board is harder than building",
+        "Mostly played guitar with friends and turned the project into a hangout for school leavers",
+        "A university teacher's visit validated trying something different from the usual clinic-management project",
+        "Learned early that a product dies when the community doesn't show up"
+      ],
+      "stack": [
+        "PHP",
+        "Elgg",
+        "MySQL"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "paper",
+        "w": 46,
+        "h": 156
+      },
+      "spine": "CITAM"
+    },
+    {
+      "id": "lamu",
+      "company": "Lamu Software",
+      "role": "Intern",
+      "employmentType": "Internship",
+      "start": "2013-09",
+      "end": "2013-11",
+      "period": "Sep 2013 - Nov 2013 · 3 mos",
+      "bookTitle": "2013",
+      "location": "Nairobi, Kenya",
+      "mode": "",
+      "tagline": "Intern @ Lamu Software",
+      "summary": "My first attachment and first real exposure to software — a three-month Django internship where I was honestly terrible at building websites, made something ugly I was very proud of, and caught the bug.",
+      "whatIDid": "It was my first attachment, at a small software shop building websites. I was using Django, with CSS and JavaScript, in the era before Bootstrap and Tailwind — so the styling was all written by hand. Honestly, I was very, very bad at building websites when I started. The guys there did a good job teaching me how to build software, or at least how to build websites. I did deliver something — it was very ugly, but I was very proud of it. That one internship led to me building three, four, five websites for different people; it was my first foray into building software solutions for people.",
+      "howItFelt": "Humbling and exciting at the same time. I was bad, and I knew it, but I was learning fast and I had something to show. The guy running the place went to the US with his wife; we didn't get paid and he kind of disappeared for a month or so. But it was experience.",
+      "whatILearned": "I learned how to actually build software — how to take a stack and ship something with it. I learned that ugly first versions are still worth being proud of, and that the confidence from one delivered website can turn into five more.",
+      "howItChangedMe": "Lamu is where I first touched software, and it's the reason I kept building. It went from one internship to websites for different people — my first taste of making things for people and getting something back, even if it wasn't money.",
+      "highlights": [
+        "First ever software attachment — Django, CSS, and JavaScript before Bootstrap and Tailwind",
+        "Was honestly very bad at websites at first; the team there taught me how to build software",
+        "Delivered something very ugly and was very proud of it",
+        "Built three to five websites for different people afterward — my first foray into software solutions for people",
+        "Went unpaid when the boss disappeared to the US — but it was experience"
+      ],
+      "stack": [
+        "Django",
+        "Python",
+        "CSS",
+        "JavaScript"
+      ],
+      "links": [],
+      "photos": [],
+      "book": {
+        "tone": "warm",
+        "w": 44,
+        "h": 150
+      },
+      "spine": "LAMU"
+    }
+  ],
+  "education": [
+    {
+      "id": "strathmore",
+      "institution": "Strathmore University",
+      "program": "BBIT",
+      "programFull": "Bachelor of Business Information Technology",
+      "start": "",
+      "end": "",
+      "bookTitle": "University",
+      "location": "Nairobi, Kenya",
+      "tagline": "BBIT @ Strathmore",
+      "summary": "Not the degree — the chapter. Philosophy, a recommendation-system project, a lot of guitar, debating anyone who'd let me, songs I wrote, friends I kept, and a few hard years that taught me who I am.",
+      "whatIDid": "I did BBIT at Strathmore University. Philosophy was absolutely fun. My project was fun too: I built a referral system — my first time building a recommendation system. I read about how networks work; I didn't understand very much, but enough to build something. I spent a healthy chunk of my time playing guitar — not most of it, but enough — and I'm glad I did. I liked talking a lot and figured I could speak, so I took it as a challenge: every time we were asked to speak in class, I'd take the floor. I started out performative and became a genuinely good speaker. I partied too much, had many crushes, and wrote songs — very tender, heartsy ones. I remember balancing the little money I had — lunch was often a question — and waiting for the labs to empty after five so I could use them until six-thirty or seven to finish my assignments. My mom didn't know why I came home so late, and I didn't tell her it was because I didn't have a computer; I had it in my head that I'd buy one for myself.",
+      "howItFelt": "It was a good experience, mostly. I was allowed to be there, and I made the most of it in my own way — playing guitar, speaking up, writing songs. I made friends I still have; one of my best friends is from Strathmore and I'm very grateful. I also struggled a lot with my depression — very serious ups and downs — but I understood a lot about myself, and that helped. I lost my faith in that school too, funnily enough: I tried to find an evidence-based, objective way to confirm that Christianity was the best argument for life, and ended up locking myself out of it. Funny.",
+      "whatILearned": "That I could speak — and that taking every opportunity to do it turned a performative habit into something real. That I could teach myself enough about networks to build a recommendation system from a half-understanding. That I could be broke and computer-less and still figure it out. And a lot about myself — enough to start being medicine for my own head.",
+      "howItChangedMe": "Strathmore is where I got comfortable being myself: the speaker, the guitarist, the guy with the songs, the friend. It also cracked some things open — my faith, my mental health — and I left knowing myself better. I'm grateful I let myself have that time.",
+      "highlights": [
+        "BBIT at Strathmore University — philosophy, guitar, friends, and a lot of growing up",
+        "Built a referral system: my first recommendation system, learned from reading about networks with just enough understanding to make it work",
+        "Turned class speaking opportunities into a real skill — from performative to genuinely good",
+        "Wrote tender, heartsy songs and played a healthy chunk of guitar",
+        "Waited for the labs to empty after 5pm to finish assignments because I didn't have a computer — and kept that to myself",
+        "Learned a lot about myself through serious ups and downs with depression, and lost my faith trying to prove it"
+      ],
+      "photos": [],
+      "book": {
+        "tone": "paper",
+        "w": 52,
+        "h": 170
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "daily-counter",
+      "name": "Our Daily Counter",
+      "file": "daily-counter.project",
+      "status": "beta",
+      "years": "2026",
+      "title": "Our Daily Counter",
+      "summary": "A local-first personal and shared daily counter app. A short list of countable metrics — water, coffee, mood, exercise, study — each with an instant +/− button, plus real day, calendar, stats and streak views.",
+      "points": [
+        "One-tap +/− on each metric card — a tap writes a local entry immediately, no forms, no navigation, no predictions",
+        "Home bento with marble jars and stamp cards; Day, Calendar, Groups and Profile views; light Japanese-inspired design system across three palettes and duet styles",
+        "Shared counters sync peer-to-peer between two phones with no backend and no accounts; personal metrics never leave the device",
+        "Built with React Native, Expo Router, Ignite Red, TanStack Query and SQLite — tested with Maestro and Jest",
+        "Currently in beta — the design system has an interactive app prototype if you want to poke the controls"
+      ],
+      "stack": [
+        "React Native",
+        "Expo",
+        "Ignite Red",
+        "TypeScript",
+        "SQLite"
+      ],
+      "links": [],
+      "images": [
+        {
+          "src": "/projects/daily-counter-groups.webp",
+          "caption": "Groups — bento home with Morning, Household and Us counters"
+        },
+        {
+          "src": "/projects/daily-counter-stats.webp",
+          "caption": "Stats — weekly totals and chart per metric"
+        },
+        {
+          "src": "/projects/daily-counter-calendar.webp",
+          "caption": "Calendar — a month of shared counting at a glance"
+        },
+        {
+          "src": "/projects/daily-counter-new-metric.webp",
+          "caption": "New metric — pick a group, who counts, and start counting"
+        }
+      ],
+      "personal": "",
+      "tone": "acid",
+      "w": 54,
+      "h": 176,
+      "spine": "Daily Counter"
+    },
+    {
+      "id": "deepvoid",
+      "name": "DEEPVOID",
+      "file": "deepvoid.game",
+      "status": "beta",
+      "years": "2026",
+      "title": "DEEPVOID",
+      "summary": "A bootleg Love and Deepspace you can play in the browser. No build step, no dependencies, no apologies.",
+      "points": [
+        "A romance/dating-sim parody with four hunters — Zephyr, Dr. Kael Voss, Caspian and the unlockable Nox",
+        "Resonance gacha: 1× or 10× pulls with a 4★ floor, 60-pull 5★ pity, and duplicates converted into bond",
+        "Branching conversations with three scenarios per hunter, unlocked by bond; replaying pays less because love is a grind",
+        "Real-time Void Breach battle — strike on cooldown, guard during the ⚠ INCOMING telegraph, and unleash Resonance at 100%",
+        "Saves automatically to localStorage; plain HTML, CSS, JS and canvas — in beta"
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Canvas"
+      ],
+      "links": [],
+      "images": [
+        {
+          "src": "/projects/deepvoid-landing.webp",
+          "caption": "DEEPVOID landing — four hunters, one collapsing universe, zero budget"
+        },
+        {
+          "src": "/projects/deepvoid-app.webp",
+          "caption": "Hunter home — Zephyr, the Last Lightbearer"
+        }
+      ],
+      "personal": "",
+      "tone": "ink",
+      "w": 52,
+      "h": 172,
+      "spine": "DEEPVOID"
+    },
+    {
+      "id": "tokens-go-brrr",
+      "name": "AI Usage — tokens-go-brrr",
+      "file": "tokens-go-brrr",
+      "status": "beta",
+      "years": "2026",
+      "title": "AI Usage — tokens-go-brrr",
+      "summary": "A GNOME Shell / KDE Plasma panel indicator plus a small daemon that shows your AI coding limits at a glance — Cursor, Claude Code, OpenCode, Codex and Pi.",
+      "whatIDid": "Built a top-bar status dot that goes green, amber or red with your worst primary meter across providers, and shows live session logos while you work. Clicking it opens a popover with each provider's meters, reset copy, a guide and an about panel. The Python daemon polls the usage endpoints and tracks which sessions are running.",
+      "howItFelt": "I wanted to see how much juice my AI tools had left without opening five different dashboards. It's a small utility that ended up getting a real UI, a daemon, GNOME and Plasma builds, and its own download page.",
+      "points": [
+        "GNOME Shell extension + KDE Plasma widget + Python daemon tracking Cursor, Claude Code, OpenCode, Codex and Pi limits",
+        "Top-bar green/amber/red status dot, live session logos, and a popover with meters, reset copy and guides",
+        "Shipped installers for Fedora and Debian/Ubuntu as AI Usage (cursor-spend-monitor) v0.7.0",
+        "Still in beta and growing"
+      ],
+      "links": [
+        {
+          "label": "source on github",
+          "href": "https://github.com/fredrickmakoffu/tokens-go-brrr"
+        },
+        {
+          "label": "download AI Usage",
+          "href": "https://fredrickmakoffu.github.io/cursor-spend-monitor-releases/"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "stack": [
+        "Python",
+        "GNOME Shell",
+        "KDE Plasma",
+        "systemd"
+      ],
+      "tone": "warm",
+      "w": 54,
+      "h": 180,
+      "spine": "AI Usage"
+    },
+    {
+      "id": "tapp",
+      "name": "Tapp",
+      "file": "tapp.budget",
+      "status": "beta",
+      "years": "2026",
+      "title": "Tapp",
+      "summary": "A local-first family budgeting app built around a single low-friction action: tap once at the moment of spend, then review and correct later.",
+      "points": [
+        "One persistent single-button expense log — a tap creates a local expense immediately and predicts a category from routine and context",
+        "Lightweight review flow defers correction; built for shared household visibility, offline resilience and quick daily use",
+        "React Native + Ignite Red + Expo Router; SQLite with Drizzle for durable local data, TanStack Query for reads",
+        "Simplicity over spreadsheets: budgeting as a habit, not a financial workflow — in beta"
+      ],
+      "stack": [
+        "React Native",
+        "Expo",
+        "SQLite",
+        "Drizzle",
+        "TypeScript"
+      ],
+      "links": [],
+      "images": [],
+      "personal": "",
+      "tone": "paper",
+      "w": 46,
+      "h": 160,
+      "spine": "Tapp"
+    },
+    {
+      "id": "unwritten",
+      "name": "Unwritten",
+      "file": "unwritten.project",
+      "status": "live",
+      "years": "2026",
+      "title": "Unwritten",
+      "summary": "A generator for handwriting that comes apart — sentences start out legible, then get stretched, swirled and piled up until writing turns into texture.",
+      "points": [
+        "Generative web toy with two seeds (words + distortion), nine close variations, presets, palettes, paper surfaces and grounds (watercolour wash, mosaic, crackle glaze)",
+        "Terminal-looking interface with a Cmd/Ctrl+K command palette, appearance modes, seasons and meaningful sound design",
+        "Capture your own handwriting from a phone or tablet; save work in-browser; export PNG up to 6,000 px or SVG for prints and pen plotters",
+        "Inspired by Amy Goodchild's handwriting experiments — all code, words and presets original to the project",
+        "Three pieces from it hang in the Room frames; live at unwritten.fly.dev"
+      ],
+      "stack": [
+        "JavaScript",
+        "Canvas",
+        "SVG",
+        "Node.js"
+      ],
+      "links": [
+        {
+          "label": "open unwritten.fly.dev",
+          "href": "https://unwritten.fly.dev"
+        }
+      ],
+      "images": [
+        {
+          "src": "/projects/unwritten-whirlpool.webp",
+          "caption": "Whirlpool — a sentence stretched and swirled until writing becomes texture"
+        },
+        {
+          "src": "/projects/unwritten-dissolving-field.webp",
+          "caption": "Dissolving field — three columns of cursive caught in a wave"
+        },
+        {
+          "src": "/projects/unwritten-parchment-wave.webp",
+          "caption": "Parchment wave — letterpress handwriting on crackle paper dissolving into ink"
+        }
+      ],
+      "personal": "",
+      "tone": "ink",
+      "w": 58,
+      "h": 180,
+      "spine": "Unwritten"
+    },
+    {
+      "id": "maptoposter",
+      "name": "Map Poster Generator",
+      "file": "maptoposter",
+      "status": "",
+      "years": "2026",
+      "title": "Map Poster Generator",
+      "summary": "Minimalist city map posters for any city in the world — geocode a place, fetch its street network, and render a print-ready poster in a chosen theme.",
+      "points": [
+        "Python CLI built on OSMnx, Matplotlib and requests: pick city/country, centre, radius, theme and poster width (up to 20 inches)",
+        "17 themes including terracotta, japanese ink, neon cyberpunk, midnight blue, warm beige, blueprint, forest, emerald, contrast zones and pastel dream",
+        "Generates one poster, all themes at once, or custom themes from JSON; includes fonts and caching",
+        "A customization of the open-source Map Poster project by Ankur Gupta"
+      ],
+      "stack": [
+        "Python",
+        "OSMnx",
+        "Matplotlib"
+      ],
+      "links": [
+        {
+          "label": "original project",
+          "href": "https://github.com/originalankur/maptoposter"
+        }
+      ],
+      "images": [
+        {
+          "src": "/projects/map-tokyo.webp",
+          "caption": "Tokyo — Japanese ink theme"
+        },
+        {
+          "src": "/projects/map-marrakech.webp",
+          "caption": "Marrakech — terracotta theme"
+        },
+        {
+          "src": "/projects/map-singapore.webp",
+          "caption": "Singapore — neon cyberpunk theme"
+        }
+      ],
+      "personal": "",
+      "tone": "warm",
+      "w": 50,
+      "h": 166,
+      "spine": "Map Posters"
+    },
+    {
+      "id": "sampulator",
+      "name": "Sampulator (desktop)",
+      "file": "sampulator.app",
+      "status": "",
+      "years": "2026",
+      "title": "Sampulator (desktop)",
+      "summary": "A smaller, refined Rust desktop homage to Sampulator — keyboard sampler + live loop recorder — with switchable Patatap sound kits and a field-recording Phrase Mode.",
+      "points": [
+        "Original Sampulator key layout (number row + QWERTY banks); Shift+R records a take, Space plays/stops, Esc cancels",
+        "BPM, bars (2/4/8/16), time signature and metronome; up to five layered tracks with mute / solo / delete",
+        "Kit switcher across Sampulator + Patatap A–G; save/load project JSON and export loops as WAV",
+        "Phrase Mode builds generative collages from a CC0 bank with cut modes, shape macros and a circular playhead",
+        "Built in Rust as a desktop app"
+      ],
+      "stack": [
+        "Rust"
+      ],
+      "links": [],
+      "images": [],
+      "personal": "",
+      "tone": "acid",
+      "w": 48,
+      "h": 162,
+      "spine": "Sampulator"
+    },
+    {
+      "id": "terminal-inspired-ui",
+      "name": "terminal-inspired-ui",
+      "file": "terminal-ui",
+      "status": "live",
+      "years": "2026",
+      "title": "terminal-inspired-ui",
+      "summary": "A terminal-inspired license-management dashboard and UI playground — command palette, themes, animated numbers and PS2-flavoured sounds.",
+      "points": [
+        "License management screen with tabs, keyboard navigation and a command palette",
+        "Time-aware themes, seasonal particle effects and PS2-style button sounds",
+        "Next.js 15 + React 19 + Tailwind CSS v4, deployed on GitHub Pages",
+        "Live demo: fredrickmakoffu.github.io/terminal-inspired-ui"
+      ],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "label": "live demo",
+          "href": "https://fredrickmakoffu.github.io/terminal-inspired-ui/"
+        },
+        {
+          "label": "source on github",
+          "href": "https://github.com/fredrickmakoffu/terminal-inspired-ui"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "tone": "ink",
+      "w": 52,
+      "h": 170
+    },
+    {
+      "id": "thesignatureapp",
+      "name": "The Signature App",
+      "file": "signature.app",
+      "status": "",
+      "years": "2025",
+      "title": "The Signature App",
+      "summary": "A signature and document app with freehand drawing, PDF export and local storage — built with Vue 3 and Capacitor for Android and iOS.",
+      "points": [
+        "Pressure-sensitive freehand signature capture built on perfect-freehand",
+        "Documents and signatures stored locally with Capacitor SQLite / filesystem; swipe-to-delete and PDF export with pdf-lib",
+        "Vue 3 + Pinia + Tailwind 4, packaged with Capacitor for Android/iOS",
+        "88 commits between April and October 2025"
+      ],
+      "stack": [
+        "Vue 3",
+        "Capacitor",
+        "TypeScript",
+        "Tailwind CSS",
+        "SQLite"
+      ],
+      "links": [
+        {
+          "label": "source on github",
+          "href": "https://github.com/fredrickmakoffu/thesignatureapp"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "tone": "paper",
+      "w": 50,
+      "h": 170
+    },
+    {
+      "id": "elevation-roasters",
+      "name": "Elevation Roasters",
+      "file": "elevation-roasters",
+      "status": "live",
+      "years": "2026",
+      "title": "Elevation Roasters",
+      "summary": "Coffee storefront for Abisaki Farms in Limuru, Kenya — grow, harvest, process and pack on the farm, with orders going through WhatsApp.",
+      "points": [
+        "Story-led farm site with product showcase and an order flow wired to WhatsApp",
+        "Vite + React + TypeScript + Tailwind CSS v4; deployed on Fly.io with gostatic",
+        "Live at elevation-roasters.fly.dev"
+      ],
+      "stack": [
+        "Vite",
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "label": "live site",
+          "href": "https://elevation-roasters.fly.dev"
+        },
+        {
+          "label": "source on github",
+          "href": "https://github.com/fredrickmakoffu/elevation-roasters"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "tone": "warm",
+      "w": 50,
+      "h": 168
+    },
+    {
+      "id": "marv-final-portfolio",
+      "name": "Marv's Portfolio",
+      "file": "marv.portfolio",
+      "status": "live",
+      "years": "2026",
+      "title": "Marv's Photography Portfolio",
+      "summary": "A photography portfolio for Marv — cinematic hero, selected work, services, process, testimonials, blog and WhatsApp contact.",
+      "points": [
+        "Built as a polished, motion-led portfolio with scroll progress, custom cursor, ticker marquee and video hero",
+        "Sections for work, services, process, testimonials, stats, experience, tools and journal",
+        "React + TypeScript + Vite, deployed on Fly.io"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "links": [
+        {
+          "label": "source on github",
+          "href": "https://github.com/fredrickmakoffu/marv-final-portfolio"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "tone": "ink",
+      "w": 48,
+      "h": 164
+    },
+    {
+      "id": "svelte-room",
+      "name": "svelte-room",
+      "file": "svelte-room",
+      "status": "live",
+      "years": "side project",
+      "title": "a room — this portfolio",
+      "summary": "The room you're standing in right now — built with CSS and Svelte, with every object doing something.",
+      "points": [
+        "The room you just walked out of — books, stickies, frames, radio, guitar and a whole desktop OS inside the laptop",
+        "Svelte + Vite; the soundtrack plays real tracks from SoundCloud",
+        "Source: github.com/fredrickmakoffu/svelte-room"
+      ],
+      "stack": [
+        "Svelte",
+        "Vite"
+      ],
+      "links": [
+        {
+          "label": "source on github",
+          "href": "https://github.com/fredrickmakoffu/svelte-room"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "tone": "paper",
+      "w": 46,
+      "h": 160
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy platform",
+      "file": "pharmacy.project",
+      "status": "",
+      "years": "~2022-2023",
+      "title": "Pharmacy, from manufacturer to doorstep",
+      "summary": "A doctor wanted a website; we ended up building a full pharmacy solution — medicine from the manufacturer all the way to the patient's doorstep.",
+      "whatIDid": "A doctor came looking for a website and it turned into a much bigger product: a pharmacy solution that moved medicine from the manufacturer all the way to the doorstep. It was a PWA, and it was the first project where I really did discovery properly — sitting down, listening, asking a lot of questions about the process, doing my own research, looking at what competitors were doing, and shaping the product from there. I'd finish work, get home, and build from seven until nine or ten at night.",
+      "howItFelt": "It was a phenomenal system and I was genuinely proud of it — the kind of product people would have been very happy to have, because being able to get medicine at half the cost really matters. The discovery part was the most fun: understanding how a pharmacy actually works, from manufacturer to patient, and turning that into something simple.",
+      "whatILearned": "I learned a lot about pharmacy, and how much of product work is listening and asking questions before building. I also learned a business lesson I'm still chewing on: I didn't think enough about the business — I left that side to the doctor. I've been thinking about it a lot this year, and I want to be part of that side too: more liquid, more open, with the mindset of taking something and making it truly successful.",
+      "points": [
+        "Medicine from the manufacturer all the way to the doorstep, built as a PWA",
+        "First project with real discovery: listening sessions, process questions, personal research, and competitor analysis",
+        "Built nights from 7 to 9 or 10 after work — and learned how much a strong, cheaper product matters to people",
+        "Learned to think about the business side too, not just the build"
+      ],
+      "links": [],
+      "images": [],
+      "personal": "",
+      "stack": [
+        "PWA"
+      ],
+      "tone": "acid",
+      "w": 52,
+      "h": 166
+    },
+    {
+      "id": "rata",
+      "name": "The RATA Project",
+      "file": "rata.project",
+      "status": "",
+      "years": "2017 - Inf",
+      "title": "The RATA Project: Kenyan Music to the World",
+      "summary": "Empower exceptional yet underground Kenyan musicians by curating, recording, publishing, and marketing the content online.",
+      "points": [
+        "Empower exceptional yet underground Kenyan musicians by curating, recording, publishing, and marketing the content online",
+        "Through live sessions featuring their performances, complemented by brief interviews and curated links, we elevated their visibility and accessibility to new audiences."
+      ],
+      "links": [
+        {
+          "label": "play on rata.fm",
+          "open": "player"
+        }
+      ],
+      "images": [],
+      "personal": "",
+      "stack": [],
+      "tone": "ink",
+      "w": 60,
+      "h": 170,
+      "spine": "RATA"
+    }
+  ],
+  "photos": [
+    {
+      "id": "frame-1",
+      "x": 130,
+      "y": 56,
+      "w": 138,
+      "h": 160,
+      "tilt": -2,
+      "src": "whirlpool-thumb.webp",
+      "full": "whirlpool.webp",
+      "label": "Unwritten — Whirlpool",
+      "caption": "Whirlpool. From Unwritten, a generator for handwriting that comes apart: a sentence starts out legible, then gets stretched and swirled into a purple vortex until the writing turns into texture.",
+      "alt": "A deep purple poster filled with a spiral of pink, blue and purple handwritten sentences dissolving into a whirlpool."
+    },
+    {
+      "id": "frame-2",
+      "x": 300,
+      "y": 84,
+      "w": 170,
+      "h": 120,
+      "tilt": 2,
+      "src": "dissolving-field-thumb.webp",
+      "full": "dissolving-field.webp",
+      "label": "Unwritten — Dissolving Field",
+      "caption": "Dissolving field. Another Unwritten preset: columns of readable cursive get caught in a wave and pulled into a diagonal plume of orange, cream and white ink on a deep green ground.",
+      "alt": "Three columns of white handwriting on a dark green square, torn into an orange and cream swirl of dissolving strokes."
+    },
+    {
+      "id": "frame-3",
+      "x": 1410,
+      "y": 120,
+      "w": 130,
+      "h": 130,
+      "tilt": -3,
+      "src": "parchment-wave-thumb.webp",
+      "full": "parchment-wave.webp",
+      "label": "Unwritten — Parchment Wave",
+      "caption": "Parchment wave. Unwritten's paper surface and crackle ground: dense cursive on aged, cracked parchment dissolves into a low ink wave as the words pile up and fray.",
+      "alt": "Aged tan parchment with a crackle pattern and dense dark cursive handwriting dissolving into a wavy ink line along the bottom."
+    }
+  ],
+  "music": {
+    "stationName": "Wild Apple × thewrathofsponge",
+    "tagline": "Songs from my two SoundCloud accounts, streamed straight from SoundCloud.",
+    "profiles": [
+      {
+        "name": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke"
+      },
+      {
+        "name": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge"
+      }
+    ],
+    "tracks": [
+      {
+        "id": "wa-828858505",
+        "title": "Tokyo - FNL",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/tokyo-fnl",
+        "duration": 188
+      },
+      {
+        "id": "wa-524773062",
+        "title": "Heaven Must Be A Beach (that I'm not invited to)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/heaven-must-be-a-beach-that-im-not-invited-to",
+        "duration": 205
+      },
+      {
+        "id": "wa-519344235",
+        "title": "Love you to [my] death, Death, Death?",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/love-you-to-my-death-death-death",
+        "duration": 224
+      },
+      {
+        "id": "wa-519054381",
+        "title": "Death By A Thousand [ 𝑐 ℎ 𝑒 𝑎 𝑝 ] Cuts",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/death-by-a-thousand-cheap-cuts",
+        "duration": 176
+      },
+      {
+        "id": "wa-510911424",
+        "title": "Wild Flower (feat.  Kairo)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/wild-flower",
+        "duration": 328
+      },
+      {
+        "id": "wa-504515316",
+        "title": "Slow Dancing in the Dark (Joji) x Crazy (Gnarly Barkley)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/slow-dancing-in-the-dark-x-crazy",
+        "duration": 286
+      },
+      {
+        "id": "wa-501307377",
+        "title": "Die For You (with Deeee)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/die-for-you-with-deeee",
+        "duration": 224
+      },
+      {
+        "id": "wa-495955476",
+        "title": "Congratulations(Part II of 'Alone - Not Alone')",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/congratulationspart-ii-of-alone-not-alone",
+        "duration": 322
+      },
+      {
+        "id": "wa-494554761",
+        "title": "Bodies (Part 1 of 'Alone - Not Alone')",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/bodies-part-1-of-alive",
+        "duration": 173
+      },
+      {
+        "id": "wa-491675898",
+        "title": "Hesitate",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/hesitate",
+        "duration": 152
+      },
+      {
+        "id": "wa-487931565",
+        "title": "Kofi Annan",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/kofi-annan",
+        "duration": 170
+      },
+      {
+        "id": "wa-486717876",
+        "title": "Lonely",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/lonely",
+        "duration": 177
+      },
+      {
+        "id": "wa-484841997",
+        "title": "You've Got Your Mother's Eyes",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/youve-got-your-mothers-eyes",
+        "duration": 117
+      },
+      {
+        "id": "wa-481939290",
+        "title": "P!nk",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/pnk",
+        "duration": 199
+      },
+      {
+        "id": "wa-475428195",
+        "title": "The Kids!",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-kids",
+        "duration": 301
+      },
+      {
+        "id": "wa-469391391",
+        "title": "Charlie Puth - The Way I Am (A Cover, ay!)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/charlie-puth-the-way-i-am-a-cover-ay",
+        "duration": 273
+      },
+      {
+        "id": "wa-466623735",
+        "title": "Stress!",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/stress",
+        "duration": 162
+      },
+      {
+        "id": "wa-457218582",
+        "title": "Honest",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/honest",
+        "duration": 231
+      },
+      {
+        "id": "wa-455551839",
+        "title": "Them Changes",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/them-changes",
+        "duration": 216
+      },
+      {
+        "id": "wa-437936541",
+        "title": "Affection",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/affection",
+        "duration": 362
+      },
+      {
+        "id": "wa-435383217",
+        "title": "Moon, Instrumental",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/moon-instrumental",
+        "duration": 169
+      },
+      {
+        "id": "wa-435376326",
+        "title": "Edge Of The Sea, Instrumental",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/edge-of-the-sea-instrumental",
+        "duration": 287
+      },
+      {
+        "id": "wa-431066790",
+        "title": "Paris",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/paris",
+        "duration": 165
+      },
+      {
+        "id": "wa-423150792",
+        "title": "My Moon is Chocolate",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/moon-chocolate",
+        "duration": 167
+      },
+      {
+        "id": "wa-415958124",
+        "title": "Blanket Fort (w/ Mike Rumbi)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/blanket-fort",
+        "duration": 274
+      },
+      {
+        "id": "wa-412375488",
+        "title": "The Edge Of The Sea",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/edge-of-the-sea-final-final",
+        "duration": 287
+      },
+      {
+        "id": "wa-399412941",
+        "title": "Superflex!",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/superflex",
+        "duration": 242
+      },
+      {
+        "id": "wa-336703971",
+        "title": "The Universe is Lonely [Bonus]",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-is-lonely-bonus",
+        "duration": 333
+      },
+      {
+        "id": "wa-336703399",
+        "title": "The Universe is Lonely",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-is-lonely",
+        "duration": 332
+      },
+      {
+        "id": "wa-335942394",
+        "title": "The Universe Knows",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-knows",
+        "duration": 204
+      },
+      {
+        "id": "wa-335938886",
+        "title": "The Universe Breathes",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-breathes",
+        "duration": 258
+      },
+      {
+        "id": "wa-335600906",
+        "title": "The Universe Worships",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-worships",
+        "duration": 229
+      },
+      {
+        "id": "wa-335601172",
+        "title": "The Universe is Designed",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-is-designed",
+        "duration": 302
+      },
+      {
+        "id": "wa-335612331",
+        "title": "The Universe Sleeps",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/the-universe-sleeps",
+        "duration": 230
+      },
+      {
+        "id": "wa-329624429",
+        "title": "In Alcohol",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/in-alcohol",
+        "duration": 163
+      },
+      {
+        "id": "wa-329210388",
+        "title": "Dangerous(longer version)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/dangerous",
+        "duration": 467
+      },
+      {
+        "id": "wa-329210122",
+        "title": "Dangerous",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/dangerouslonger-version",
+        "duration": 300
+      },
+      {
+        "id": "wa-234635608",
+        "title": "Tokyo - Wild Apple (Song)",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/tokyo-wild-apple-song",
+        "duration": 197
+      },
+      {
+        "id": "wa-232723812",
+        "title": "Child Of Mine",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/child-of-mine",
+        "duration": 98
+      },
+      {
+        "id": "wa-223031984",
+        "title": "Edel's Birthday",
+        "artist": "wild.apple",
+        "url": "https://soundcloud.com/wildapple_ke/birth-of-e",
+        "duration": 213
+      },
+      {
+        "id": "ws-1160003452",
+        "title": "Socrates",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/socrates",
+        "duration": 157
+      },
+      {
+        "id": "ws-987502048",
+        "title": "Confetty (A Re-Telling)",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/confetty-a-re-telling",
+        "duration": 117
+      },
+      {
+        "id": "ws-939103318",
+        "title": "Empty Vessel, Chapter 1",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/empty-vessel",
+        "duration": 153
+      },
+      {
+        "id": "ws-936372100",
+        "title": "Happy Birthday Dad",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/happy-birthday-dad",
+        "duration": 212
+      },
+      {
+        "id": "ws-918225319",
+        "title": "When On High, Chapter 3",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/when-on-high",
+        "duration": 100
+      },
+      {
+        "id": "ws-914514502",
+        "title": "Evil Intention, Chapter 2",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/evil-intention",
+        "duration": 131
+      },
+      {
+        "id": "ws-867793678",
+        "title": "When The Flowers Dance",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/when-the-flowers-dance",
+        "duration": 99
+      },
+      {
+        "id": "ws-854713705",
+        "title": "Maybe jazz",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/maybe-jazz",
+        "duration": 256
+      },
+      {
+        "id": "ws-817475245",
+        "title": "thorns, 1",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/thorns-1",
+        "duration": 148
+      },
+      {
+        "id": "ws-854710819",
+        "title": "Rogue 311",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/rogue-311",
+        "duration": 192
+      },
+      {
+        "id": "ws-806190142",
+        "title": "Amy Learns To Hold A Gun, Part II",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/amy-learns-to-hold-a-gun",
+        "duration": 290
+      },
+      {
+        "id": "ws-652902815",
+        "title": "The Future Is Now, Old Man",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/the-future-is-now-old-man",
+        "duration": 306
+      },
+      {
+        "id": "ws-814753831",
+        "title": "When The Bird Comes",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/when-the-bird-comes-1",
+        "duration": 278
+      },
+      {
+        "id": "ws-814753570",
+        "title": "When The Bird Sings",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/when-the-bird-sings",
+        "duration": 217
+      },
+      {
+        "id": "ws-792038221",
+        "title": "All The Girls I Came To Love, Instrumental",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/all-the-girls-i-came-to-love-instrumental",
+        "duration": 142
+      },
+      {
+        "id": "ws-792038194",
+        "title": "All The Girls I Came To Love",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/all-the-girls-i-came-to-love",
+        "duration": 142
+      },
+      {
+        "id": "ws-731345797",
+        "title": "A Way To Pray | Stranger",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/a-way-to-pray-stranger",
+        "duration": 177
+      },
+      {
+        "id": "ws-728287486",
+        "title": "A Place To Pray",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/a-place-to-pray",
+        "duration": 153
+      },
+      {
+        "id": "ws-725824432",
+        "title": "A Time To Pray",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/a-time-to-pray",
+        "duration": 223
+      },
+      {
+        "id": "ws-708842677",
+        "title": "Seasons",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/seasons",
+        "duration": 154
+      },
+      {
+        "id": "ws-693924418",
+        "title": "Unsteady",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/unsteady",
+        "duration": 186
+      },
+      {
+        "id": "ws-693916954",
+        "title": "Thinking Of",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/thinking-of",
+        "duration": 245
+      },
+      {
+        "id": "ws-693895036",
+        "title": "Around",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/around",
+        "duration": 258
+      },
+      {
+        "id": "ws-692927584",
+        "title": "Locker",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/locker",
+        "duration": 247
+      },
+      {
+        "id": "ws-692409976",
+        "title": "The Sky Is Fake On Instagram",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/the-sky-is-fake-on-instagram",
+        "duration": 97
+      },
+      {
+        "id": "ws-684697378",
+        "title": "Take me to the party",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/take-me-to-the-party",
+        "duration": 101
+      },
+      {
+        "id": "ws-684695122",
+        "title": "Thank you Sofia",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/thank-you-sofia",
+        "duration": 96
+      },
+      {
+        "id": "ws-684610744",
+        "title": "Have Mercy",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/have-mercy",
+        "duration": 243
+      },
+      {
+        "id": "ws-634739712",
+        "title": "Oh, Happy Day",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/oh-happy-day",
+        "duration": 85
+      },
+      {
+        "id": "ws-630772668",
+        "title": "I don't need you anymore",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/i-dont-need-you-anymore",
+        "duration": 350
+      },
+      {
+        "id": "ws-624378012",
+        "title": "Mitski - Your Best American Girl (A Cover)",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/mitski-your-best-american-girl-a-cover",
+        "duration": 208
+      },
+      {
+        "id": "ws-608365254",
+        "title": "I'm sorry // Sakura (Original Guitar Loop Pedal by Sean Angus Watson)",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/im-sorry-sakura-original-guitar-loop-pedal-by-sean-angus-watson",
+        "duration": 155
+      },
+      {
+        "id": "ws-575103363",
+        "title": "When The Bird Comes",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/when-the-bird-comes",
+        "duration": 276
+      },
+      {
+        "id": "ws-401842575",
+        "title": "You Are The Way",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/you-are-the-way",
+        "duration": 108
+      },
+      {
+        "id": "ws-398877357",
+        "title": "Ease Your Body",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/ease-your-body",
+        "duration": 212
+      },
+      {
+        "id": "ws-394694718",
+        "title": "God And All His Creative Terrors",
+        "artist": "thewrathofsponge",
+        "url": "https://soundcloud.com/thewrathofsponge/god-and-all-his-creative-terrors",
+        "duration": 174
+      }
+    ],
+    "note": "All 76 public tracks from wild.apple (40) and thewrathofsponge (36), shuffled. Every track is streamable and embeddable_by all on SoundCloud; played through the official SoundCloud Widget API.",
+    "shuffle": true
+  },
+  "stickies": [
+    {
+      "id": "side-quests",
+      "title": "SIDE QUESTS",
+      "tone": "acid",
+      "rotate": -3,
+      "x": 900,
+      "y": 156,
+      "tasks": [
+        {
+          "text": "start a blog",
+          "done": true
+        },
+        {
+          "text": "fix all TODOs",
+          "done": false
+        },
+        {
+          "text": "learn Rust",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "someday",
+      "title": "SOMEDAY",
+      "tone": "warm",
+      "rotate": 2.5,
+      "x": 1028,
+      "y": 150,
+      "tasks": [
+        {
+          "text": "read 12 books",
+          "done": true
+        },
+        {
+          "text": "build a game",
+          "done": false
+        },
+        {
+          "text": "learn piano",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "this-week",
+      "title": "THIS WEEK",
+      "tone": "paper",
+      "rotate": -1.5,
+      "x": 908,
+      "y": 284,
+      "tasks": [
+        {
+          "text": "ship portfolio",
+          "done": true
+        },
+        {
+          "text": "write tests",
+          "done": false
+        },
+        {
+          "text": "call mom",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "big-ideas",
+      "title": "BIG IDEAS",
+      "tone": "acid",
+      "rotate": 3,
+      "x": 1036,
+      "y": 278,
+      "tasks": [
+        {
+          "text": "build an OS",
+          "done": false
+        },
+        {
+          "text": "create a startup",
+          "done": false
+        },
+        {
+          "text": "write a book",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "desktop": {
+    "welcome": {
+      "text": [
+        "you're inside the laptop now.",
+        "drag icons and windows around. click to open.",
+        "the door bottom-right takes you back to the room."
+      ]
+    },
+    "github": {
+      "mode": "live",
+      "contributionGraph": "removed",
+      "featuredRepos": [
+        {
+          "name": "tokens-go-brrr",
+          "url": "https://github.com/fredrickmakoffu/tokens-go-brrr",
+          "language": "Python",
+          "pushed_at": "2026-10-21",
+          "description": "GNOME indicator for AI coding limits"
+        },
+        {
+          "name": "svelte-room",
+          "url": "https://github.com/fredrickmakoffu/svelte-room",
+          "language": "Svelte",
+          "pushed_at": "2026-06-11",
+          "description": "Its a room built with CSS with Svelte"
+        },
+        {
+          "name": "elevation-roasters",
+          "url": "https://github.com/fredrickmakoffu/elevation-roasters",
+          "language": "TypeScript",
+          "pushed_at": "2026-11-21",
+          "description": "Abisaki Farms coffee storefront"
+        },
+        {
+          "name": "reaper-agent",
+          "url": "https://github.com/fredrickmakoffu/reaper-agent",
+          "language": "Python",
+          "pushed_at": "2026-08-31",
+          "description": "Conversational AI mixing agent for REAPER"
+        }
+      ]
+    },
+    "trash": {
+      "text": [
+        "home.svelte",
+        "deleted Oct 2026. it was fine."
+      ]
+    },
+    "boot": [
+      "fred.os v2026.10",
+      "mounting /projects ......... ok",
+      "mounting /work ............. ok",
+      "loading rata.fm ............ ok",
+      "welcome in."
+    ]
+  }
+}

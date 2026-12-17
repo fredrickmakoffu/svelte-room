@@ -8,7 +8,7 @@ export const openBook = writable(false);
 
 /**
  * The currently selected book's data.
- * @type {import('svelte/store').Writable<{title?: string, tagline?: string, points?: string[]}>}
+ * @type {import('svelte/store').Writable<{title?: string, tagline?: string, points?: string[], background_color?: string}>}
  */
 export const selectedBook = writable({});
 

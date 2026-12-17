@@ -1,0 +1,12 @@
+/* Shared interaction states. Hover lifts up-left onto a harder shadow, press slams down-right, focus is a dashed outline. */
+.ff-btn{transition:transform var(--dur-snap) var(--ease-snap),box-shadow var(--dur-snap) var(--ease-snap)}
+.ff-btn:hover{transform:translate(-2px,-2px);box-shadow:var(--shadow-3)!important}
+.ff-btn:active{transform:var(--press-shift);box-shadow:0 0 0 var(--black)!important}
+.ff-btn:focus-visible,.ff-lift:focus-visible,.ff-task:focus-visible{outline:2px dashed var(--black);outline-offset:4px}
+.ff-lift{transition:transform var(--dur-snap) var(--ease-snap)}
+.ff-lift:hover{transform:var(--hover-shift)}
+.ff-lift:active{transform:var(--press-shift)}
+.ff-close:hover{background:var(--black)!important;color:var(--acid)!important}
+.ff-task .ff-strike{transform:scaleX(0);transform-origin:0 50%;transition:transform var(--dur-ui) var(--ease-out)}
+.ff-task[aria-pressed="true"] .ff-strike{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.ff-btn,.ff-lift,.ff-task .ff-strike{transition:none}}
