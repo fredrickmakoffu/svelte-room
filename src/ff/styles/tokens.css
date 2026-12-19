@@ -28,6 +28,12 @@
 /* Effects: hard offset shadows only */
 --shadow-1:3px 3px 0 var(--black);--shadow-2:4px 4px 0 var(--black);--shadow-3:6px 6px 0 var(--black);
 --shadow-accent:10px 10px 0 var(--acid);
+/* Scene light: one key from the top-left, stepped shade mixed from the same palette */
+--shade-1:color-mix(in oklch,var(--black) 5%,var(--white));--shade-2:color-mix(in oklch,var(--black) 14%,var(--white));--shade-3:color-mix(in oklch,var(--black) 24%,var(--white));
+--cast-wall:10px 12px 0 var(--shade-2);--cast-floor:14px 10px 0 var(--shade-2);--cast-desk:10px 5px 0 var(--shade-2);
+--acid-hi:color-mix(in oklch,var(--acid) 70%,var(--white));--acid-low:var(--acid-700);
+--warm-hi:color-mix(in oklch,var(--warm) 70%,var(--white));--warm-low:color-mix(in oklch,var(--warm) 72%,var(--black));
+--ink-hi:color-mix(in oklch,var(--black) 82%,var(--white));
 --outline:var(--border) solid var(--line);
 --grid-bg:linear-gradient(var(--grid-line) 1px,transparent 1px) 0 0/var(--grid) var(--grid),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px) 0 0/var(--grid) var(--grid);
 
