@@ -22,65 +22,57 @@ const photos = content.photos.map((p) => ({
   full: PHOTO_ASSETS[p.full] || p.full,
 }));
 
-const workBooks = (content.work || []).map((w) => ({
-  id: w.id,
-  kind: "work",
-  section: "Work",
-  title: w.bookTitle || w.years || "",
-  bookTitle: w.bookTitle || w.years || "",
-  tagline: w.role || w.tagline || "",
-  spine: w.spine || w.company || w.role,
-  role: w.role,
-  company: w.company,
-  summary: w.summary || "",
-  whatIDid: w.whatIDid || "",
-  howItFelt: w.howItFelt || "",
-  whatILearned: w.whatILearned || "",
-  howItChangedMe: w.howItChangedMe || "",
-  highlights: w.highlights || [],
-  points: w.highlights || [],
-  stack: w.stack || [],
-  links: w.links || [],
-  period: w.period || "",
-  employmentType: w.employmentType || "",
-  mode: w.mode || "",
-  location: w.location || "",
-  roleNote: w.roleNote || "",
-  status: "",
-  tone: (w.book && w.book.tone) || "ink",
-  w: (w.book && w.book.w) || 52,
-  h: (w.book && w.book.h) || 170,
-}));
+function toWorkBook(w) {
+  return {
+    id: w.id,
+    kind: "work",
+    section: "Work",
+    title: w.bookTitle || w.years || "",
+    bookTitle: w.bookTitle || w.years || "",
+    tagline: w.role || w.tagline || "",
+    spine: w.spine || w.company || w.role,
+    role: w.role,
+    company: w.company,
+    summary: w.summary || "",
+    whatIDid: w.whatIDid || "",
+    howItFelt: w.howItFelt || "",
+    whatILearned: w.whatILearned || "",
+    howItChangedMe: w.howItChangedMe || "",
+    highlights: w.highlights || [],
+    points: w.highlights || [],
+    stack: w.stack || [],
+    links: w.links || [],
+    period: w.period || "",
+    employmentType: w.employmentType || "",
+    mode: w.mode || "",
+    location: w.location || "",
+    roleNote: w.roleNote || "",
+    status: "",
+    tone: (w.book && w.book.tone) || "ink",
+    w: (w.book && w.book.w) || 52,
+    h: (w.book && w.book.h) || 170,
+  };
+}
 
-// Curated shelf: 7 work books + 4 featured projects keep the shelf inside the room.
-const FEATURED_PROJECTS = ["daily-counter", "deepvoid", "tokens-go-brrr", "unwritten"];
-const projectBooks = FEATURED_PROJECTS
-  .map((id) => (content.projects || []).find((p) => p.id === id))
+const workById = Object.fromEntries((content.work || []).map((w) => [w.id, w]));
+
+// Inshaka going forward (newest → Inshaka), then earlier jobs after the bookend.
+const WORK_FORWARD = ["sunculture", "solutech", "mpost", "inshaka"];
+const WORK_EARLIER = ["copycat", "citam", "lamu"];
+
+const workForward = WORK_FORWARD.map((id) => workById[id])
   .filter(Boolean)
-  .map((p) => ({
-    id: p.id,
-    kind: "project",
-    section: "Projects",
-    title: p.years || "",
-    bookTitle: p.years || "",
-    tagline: p.title || p.name,
-    spine: p.spine || p.name,
-    summary: p.summary || "",
-    points: p.points || [],
-    images: p.images || [],
-    links: p.links || [],
-    stack: p.stack || [],
-    status: p.status || "",
-    tone: p.tone || "ink",
-    w: p.w || 52,
-    h: p.h || 170,
-  }));
+  .map(toWorkBook);
+const workEarlier = WORK_EARLIER.map((id) => workById[id])
+  .filter(Boolean)
+  .map((w) => ({ ...toWorkBook(w), section: "Earlier" }));
 
 export const ROOM_DATA = {
   sections: [
-    { label: "Work", books: workBooks },
-    { label: "Projects", books: projectBooks },
+    { label: "Work", books: workForward },
+    { label: "Earlier", books: workEarlier },
   ],
+  // Projects sit on sticky notes (see content.stickies), not the shelf.
   stickies: (content.stickies || []).map((s) => ({ ...s })),
   frames: photos,
 };

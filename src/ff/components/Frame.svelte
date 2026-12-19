@@ -76,7 +76,7 @@
   {#if !moved}<div class="frame-nail" /><div class="frame-str" />{/if}
   <div class="frame-box">
     <div class="photo">
-      {#if src}<img {src} alt={alt || caption || label} draggable="false" style="width:100%;height:100%;object-fit:cover;display:block;pointer-events:none" />{:else}{label}{/if}
+      {#if src}<img {src} alt={alt || caption || label} draggable="false" />{:else}{label}{/if}
     </div>
   </div>
 </div>
