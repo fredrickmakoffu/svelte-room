@@ -854,10 +854,10 @@
   "photos": [
     {
       "id": "frame-1",
-      "x": 130,
-      "y": 56,
-      "w": 138,
-      "h": 160,
+      "x": 118,
+      "y": 48,
+      "w": 128,
+      "h": 148,
       "tilt": -2,
       "src": "whirlpool-thumb.webp",
       "full": "whirlpool.webp",
@@ -867,10 +867,10 @@
     },
     {
       "id": "frame-2",
-      "x": 300,
-      "y": 84,
-      "w": 170,
-      "h": 120,
+      "x": 268,
+      "y": 58,
+      "w": 148,
+      "h": 112,
       "tilt": 2,
       "src": "dissolving-field-thumb.webp",
       "full": "dissolving-field.webp",
@@ -881,7 +881,7 @@
     {
       "id": "frame-3",
       "x": 1410,
-      "y": 120,
+      "y": 100,
       "w": 130,
       "h": 130,
       "tilt": -3,
@@ -1444,89 +1444,89 @@
   },
   "stickies": [
     {
-      "id": "side-quests",
-      "title": "SIDE QUESTS",
+      "id": "daily-counter",
+      "title": "DAILY COUNTER",
       "tone": "acid",
       "rotate": -3,
-      "x": 900,
-      "y": 156,
+      "x": 870,
+      "y": 146,
       "tasks": [
         {
-          "text": "start a blog",
-          "done": true
-        },
-        {
-          "text": "fix all TODOs",
+          "text": "tap to log water, mood, habits",
           "done": false
         },
         {
-          "text": "learn Rust",
+          "text": "share counters · no account",
+          "done": false
+        },
+        {
+          "text": "react native · beta",
           "done": false
         }
       ]
     },
     {
-      "id": "someday",
-      "title": "SOMEDAY",
+      "id": "deepvoid",
+      "title": "DEEPVOID",
       "tone": "warm",
       "rotate": 2.5,
-      "x": 1028,
-      "y": 150,
+      "x": 1034,
+      "y": 142,
       "tasks": [
         {
-          "text": "read 12 books",
-          "done": true
-        },
-        {
-          "text": "build a game",
+          "text": "browser dating-sim parody",
           "done": false
         },
         {
-          "text": "learn piano",
+          "text": "gacha, bond, void battles",
+          "done": false
+        },
+        {
+          "text": "plain html · beta",
           "done": false
         }
       ]
     },
     {
-      "id": "this-week",
-      "title": "THIS WEEK",
+      "id": "tokens-go-brrr",
+      "title": "AI USAGE",
       "tone": "paper",
       "rotate": -1.5,
-      "x": 908,
-      "y": 284,
-      "tasks": [
-        {
-          "text": "ship portfolio",
-          "done": true
-        },
-        {
-          "text": "write tests",
-          "done": false
-        },
-        {
-          "text": "call mom",
-          "done": true
-        }
-      ]
-    },
-    {
-      "id": "big-ideas",
-      "title": "BIG IDEAS",
-      "tone": "acid",
-      "rotate": 3,
-      "x": 1036,
+      "x": 876,
       "y": 278,
       "tasks": [
         {
-          "text": "build an OS",
+          "text": "see AI coding limits live",
           "done": false
         },
         {
-          "text": "create a startup",
+          "text": "cursor · claude · codex",
           "done": false
         },
         {
-          "text": "write a book",
+          "text": "gnome + kde panel",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "unwritten",
+      "title": "UNWRITTEN",
+      "tone": "acid",
+      "rotate": 3,
+      "x": 1038,
+      "y": 274,
+      "tasks": [
+        {
+          "text": "handwriting that dissolves",
+          "done": false
+        },
+        {
+          "text": "generative ink posters",
+          "done": false
+        },
+        {
+          "text": "whirlpools · parchment",
           "done": false
         }
       ]

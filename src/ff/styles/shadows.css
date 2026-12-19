@@ -1,0 +1,106 @@
+/* Scene shadow pass — follows the room's existing rules: one hard key light
+   from the top-left, stepped paper shade built from the palette, no blur.
+   Loaded after room.scss; every rule is gated by .shadows so the flag can
+   switch the whole pass off (see lib/flags.js). */
+
+.stage.shadows { --shade-near: var(--shade-2); --shade-far: var(--shade-3); }
+
+/* ---- Wall: hung things get an ink edge plus a warm cast on the wall ---- */
+.stage.shadows .frame-box { box-shadow: var(--shadow-2), var(--cast-wall); }
+.stage.shadows .sign { box-shadow: 4px 4px 0 var(--acid), var(--cast-wall); }
+.stage.shadows .sticky .paper { box-shadow: 3px 3px 0 var(--black), 8px 9px 0 var(--shade-2); }
+.stage.shadows .clock-face { box-shadow: var(--shadow-3), var(--cast-wall); }
+.stage.shadows .win-frame { box-shadow: var(--shadow-3), var(--cast-wall); }
+.stage.shadows .sill { box-shadow: var(--shadow-2), 8px 9px 0 var(--shade-2); }
+.stage.shadows .shelf-board { box-shadow: var(--shadow-2), var(--cast-wall); }
+.stage.shadows .tag { box-shadow: 3px 4px 0 var(--shade-2); }
+.stage.shadows .curtain { box-shadow: 5px 6px 0 var(--shade-1), 10px 12px 0 var(--shade-2); }
+
+/* Shelf objects: a warm shade on the wall behind them, no extra ink */
+.stage.shadows .book { box-shadow: 4px 5px 0 var(--shade-2); }
+.stage.shadows .bookend { box-shadow: 3px 3px 0 var(--black), 7px 8px 0 var(--shade-2); }
+
+/* ---- Desk: objects cast sideways along the desk top ---- */
+.stage.shadows .lamp-base { box-shadow: 3px 3px 0 var(--black), var(--cast-desk); }
+.stage.shadows .lap-base { box-shadow: 3px 3px 0 var(--black), var(--cast-desk); }
+.stage.shadows .mug-body { box-shadow: 3px 3px 0 var(--black), 9px 5px 0 var(--shade-2); }
+.stage.shadows .radio-body { box-shadow: 4px 4px 0 var(--black), var(--cast-desk); }
+.stage.shadows .g-bot { box-shadow: var(--shadow-3), var(--cast-wall); }
+
+/* ---- Floor: stepped cast blocks under the things that stand on it ---- */
+.desk-cast { display: none; }
+.stage.shadows .desk-cast {
+  display: block;
+  position: absolute;
+  height: 16px;
+  background: linear-gradient(180deg, var(--shade-2) 0 10px, var(--shade-3) 10px 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.stage.shadows .plant::before,
+.stage.shadows .cat::before,
+.stage.shadows .guitar::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  background: linear-gradient(180deg, var(--shade-2) 0 60%, var(--shade-3) 60% 100%);
+}
+.stage.shadows .plant::before { left: 40px; bottom: -6px; width: 132px; height: 14px; }
+.stage.shadows .cat::before { left: 14px; bottom: -2px; width: 236px; height: 16px; }
+.stage.shadows .guitar::before { left: 44px; bottom: 2px; width: 150px; height: 16px; }
+.stage.shadows .rug { box-shadow: 10px 9px 0 var(--shade-2); }
+
+/* Leaf plane sits a step off the wall */
+.stage.shadows .leaf { box-shadow: 3px 3px 0 var(--shade-2); }
+
+/* ---- Stepped surface shade on the curved / focal pieces only ---- */
+.stage.shadows .guitar .g-bot {
+  background: radial-gradient(circle at 32% 30%, var(--warm-hi) 0 34%, var(--warm) 34% 74%, var(--warm-low) 74% 100%);
+}
+.stage.shadows .guitar .g-top {
+  background: radial-gradient(circle at 32% 30%, var(--warm-hi) 0 34%, var(--warm) 34% 100%);
+}
+.stage.shadows .lamp-shade {
+  background: linear-gradient(125deg, var(--acid-hi) 0 28%, var(--acid) 28% 72%, var(--acid-low) 72% 100%);
+}
+.stage.shadows .mug-body {
+  background: linear-gradient(90deg, var(--warm-hi) 0 22%, var(--warm) 22% 68%, var(--warm-low) 68% 100%);
+}
+.stage.shadows .sun {
+  background: radial-gradient(circle at 32% 32%, var(--acid-hi) 0 42%, var(--acid) 42% 76%, var(--acid-low) 76% 100%);
+  box-shadow: 0 0 0 8px color-mix(in oklch, var(--acid) 24%, transparent);
+}
+.stage.shadows .clock-face {
+  background: radial-gradient(circle at 38% 34%, var(--white) 0 56%, var(--shade-1) 56% 82%, var(--shade-2) 82% 100%);
+}
+.stage.shadows .cat .cat-head,
+.stage.shadows .cat .cat-body {
+  background: radial-gradient(circle at 32% 28%, var(--ink-hi) 0 36%, var(--black) 36% 100%);
+}
+
+/* Sticky notes: stepped paper bands, keyed off their existing tones */
+.stage.shadows .sticky.tone-acid .paper {
+  background: linear-gradient(155deg, var(--acid-hi) 0 16%, var(--acid) 16% 84%, var(--acid-low) 84% 100%);
+}
+.stage.shadows .sticky.tone-warm .paper {
+  background: linear-gradient(155deg, var(--warm) 0 78%, var(--warm-low) 78% 100%);
+}
+.stage.shadows .sticky.tone-paper .paper {
+  background: linear-gradient(155deg, var(--white) 0 18%, var(--shade-1) 18% 82%, var(--shade-2) 82% 100%);
+}
+
+/* ---- Glow: the desk lamp keeps a soft pool of acid on the wall ---- */
+.stage.shadows .lamp::before {
+  content: "";
+  position: absolute;
+  left: -140px;
+  top: -110px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, oklch(0.92 0.21 125 / .16) 0 30%, transparent 68%);
+  pointer-events: none;
+  z-index: -1;
+}

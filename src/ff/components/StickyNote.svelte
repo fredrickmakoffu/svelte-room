@@ -11,7 +11,7 @@
   export let onOpen = () => {};
 </script>
 
-<Toy {x} {y} w={112} h={112} className={"sticky tone-" + tone} style="--r:{rotate}deg" label={title.toLowerCase() + " — open"}
+<Toy {x} {y} w={154} h={120} className={"sticky tone-" + tone} style="--r:{rotate}deg" label={title.toLowerCase() + " — open"}
   on:click={(e) => { sfx("bloop", 640); onOpen(e.detail); }}>
   <div class="paper">
     <span class="s-label">{title}</span>
