@@ -69,7 +69,6 @@
   background: linear-gradient(90deg, var(--warm-hi) 0 22%, var(--warm) 22% 68%, var(--warm-low) 68% 100%);
 }
 .stage.shadows .sun {
-  background: radial-gradient(circle at 32% 32%, var(--acid-hi) 0 42%, var(--acid) 42% 76%, var(--acid-low) 76% 100%);
   box-shadow: 0 0 0 8px color-mix(in oklch, var(--acid) 24%, transparent);
 }
 .stage.shadows .clock-face {
