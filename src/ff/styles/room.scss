@@ -446,3 +446,47 @@
 .sticky .s-label{font:800 9.5px/1.2 var(--f-body);letter-spacing:.12em;margin-bottom:4px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sticky .s-task{font:500 10px/1.3 var(--f-body);margin:0 0 2px;overflow-wrap:anywhere;hyphens:auto}
 .sticky .s-task:last-child{margin-bottom:0}
+
+/* ---------- Bio window ----------
+   Pixel garden outside the glass: 2x2 panes each with their own dither
+   texture, checker-dithered flora drifting across, a stepped ground, a
+   branch and a hollow ring moon. Same room palette: day = paper, night = ink. */
+.stage .win-toy .sky{--bio-dither:color-mix(in oklch,var(--ink) 12%,transparent);--bio-dither-2:color-mix(in oklch,var(--ink) 20%,transparent)}
+.stage .win-toy .sky.night{--bio-dither:color-mix(in oklch,var(--paper) 14%,transparent);--bio-dither-2:color-mix(in oklch,var(--paper) 23%,transparent)}
+
+/* pane textures: vertical pixel stripes left, checker dither fading right */
+.stage .win-toy .pane{pointer-events:none}
+.stage .win-toy .pane.p1,.stage .win-toy .pane.p3{background:repeating-linear-gradient(90deg,var(--bio-dither-2) 0 3px,transparent 3px 9px)}
+.stage .win-toy .pane.p1{left:0;top:0;width:50%;height:54%}
+.stage .win-toy .pane.p3{left:0;top:54%;width:50%;height:46%}
+.stage .win-toy .pane.p2{right:0;top:0;width:50%;height:54%;background:conic-gradient(var(--bio-dither) 25%,transparent 0 50%,var(--bio-dither) 0 75%,transparent 0) 0 0/9px 9px;-webkit-mask-image:linear-gradient(205deg,#000 0 30%,transparent 88%);mask-image:linear-gradient(205deg,#000 0 30%,transparent 88%)}
+.stage .win-toy .pane.p4{right:0;top:54%;width:50%;height:46%;background:conic-gradient(var(--bio-dither) 25%,transparent 0 50%,var(--bio-dither) 0 75%,transparent 0) 0 0/9px 9px;-webkit-mask-image:linear-gradient(180deg,#000 0 12%,transparent 58%);mask-image:linear-gradient(180deg,#000 0 12%,transparent 58%)}
+
+/* pixel sun + hollow ring moon */
+.stage .win-toy .sky .sun{left:120px;top:40px;width:54px;height:54px;background:conic-gradient(var(--acid-hi) 25%,var(--acid) 0 50%,var(--acid-hi) 0 75%,var(--acid) 0) 0 0/10px 10px}
+.stage .win-toy .sky .moon{left:126px;top:50px;width:44px;height:44px;border:6px solid var(--acid);border-radius:50%;background:transparent;box-shadow:none}
+
+/* pixel stars — square specks plus two twinkling crosses */
+.stage .win-toy .sky .star{width:4px;height:4px;border-radius:0;background:var(--acid);opacity:0;transition:opacity var(--t-slow)}
+.stage .win-toy .sky.night .star{opacity:1;animation:ffr-twinkle 1.8s steps(2,end) infinite alternate}
+.stage .win-toy .sky .star.plus::before,.stage .win-toy .sky .star.plus::after{content:"";position:absolute;background:var(--acid)}
+.stage .win-toy .sky .star.plus::before{left:-4px;top:0;width:12px;height:4px}
+.stage .win-toy .sky .star.plus::after{left:0;top:-4px;width:4px;height:12px}
+
+/* checker-dithered petal clouds drifting across the panes in stepped pixels */
+.stage .win-toy .bio-blob{--blob:var(--warm);--blob-hi:var(--warm-hi);left:0;top:0;width:44px;height:16px;pointer-events:none;background:conic-gradient(var(--blob-hi) 25%,var(--blob) 0 50%,var(--blob-hi) 0 75%,var(--blob) 0) 0 0/8px 8px;animation:bio-drift 22s steps(56) infinite;will-change:transform}
+.stage .win-toy .bio-blob.b1{top:34px;left:10px;width:48px;height:16px;clip-path:polygon(12% 0,70% 0,70% 25%,100% 25%,100% 75%,82% 75%,82% 100%,22% 100%,22% 75%,0 75%,0 37%,12% 37%);animation-duration:24s;animation-delay:-3s}
+.stage .win-toy .bio-blob.b2{--blob:var(--warm-hi);--blob-hi:color-mix(in oklch,var(--warm-hi) 55%,var(--paper));top:112px;left:46px;width:34px;height:14px;clip-path:polygon(0 30%,16% 30%,16% 0,62% 0,62% 22%,88% 22%,88% 55%,100% 55%,100% 100%,44% 100%,44% 78%,14% 78%,14% 55%,0 55%);animation-duration:19s;animation-delay:-10s}
+.stage .win-toy .bio-blob.b3{top:196px;left:24px;width:44px;height:18px;clip-path:polygon(10% 0,56% 0,56% 18%,84% 18%,84% 42%,100% 42%,100% 78%,72% 78%,72% 100%,28% 100%,28% 82%,0 82%,0 46%,10% 46%);animation-duration:27s;animation-delay:-19s}
+.stage .win-toy .bio-blob.b4{top:218px;left:72px;width:34px;height:14px;clip-path:polygon(0 25%,22% 25%,22% 0,70% 0,70% 28%,100% 28%,100% 72%,46% 72%,46% 100%,16% 100%,16% 72%,0 72%);animation-duration:17s;animation-delay:-14s}
+.stage .win-toy .bio-blob.b5{--blob:var(--warm-hi);--blob-hi:color-mix(in oklch,var(--warm-hi) 55%,var(--paper));top:78px;left:34px;width:40px;height:14px;clip-path:polygon(0 20%,40% 20%,40% 0,80% 0,80% 35%,100% 35%,100% 80%,60% 80%,60% 100%,18% 100%,18% 75%,0 75%);animation-duration:23s;animation-delay:-12s}
+.stage .win-toy .bio-blob.b6{top:172px;left:6px;width:30px;height:12px;clip-path:polygon(14% 0,72% 0,72% 30%,100% 30%,100% 75%,50% 75%,50% 100%,20% 100%,20% 70%,0 70%,0 35%,14% 35%);animation-duration:21s;animation-delay:-16s}
+@keyframes bio-drift{from{transform:translateX(-130px)}to{transform:translateX(210px)}}
+
+/* stepped pixel ground mounds + a little acid branch */
+.stage .win-toy .bio-ground{left:0;bottom:0;width:100%;height:44px;pointer-events:none}
+.stage .win-toy .bio-ground::before,.stage .win-toy .bio-ground::after{content:"";position:absolute;bottom:0;background:conic-gradient(var(--warm-hi) 25%,var(--warm) 0 50%,var(--warm-hi) 0 75%,var(--warm) 0) 0 0/8px 8px}
+.stage .win-toy .bio-ground::before{left:-2px;width:108px;height:34px;clip-path:polygon(0 36%,12% 36%,12% 24%,28% 24%,28% 12%,48% 12%,48% 28%,68% 28%,68% 44%,86% 44%,86% 58%,100% 58%,100% 100%,0 100%)}
+.stage .win-toy .bio-ground::after{right:-2px;width:102px;height:28px;clip-path:polygon(0 34%,10% 34%,10% 18%,26% 18%,26% 30%,44% 30%,44% 42%,62% 42%,62% 22%,78% 22%,78% 34%,100% 34%,100% 100%,0 100%)}
+.stage .win-toy .bio-branch{right:52px;bottom:18px;width:4px;height:4px;pointer-events:none;background:var(--acid);box-shadow:0 -4px 0 var(--acid),0 -8px 0 var(--acid),0 -12px 0 var(--acid),0 -16px 0 var(--acid),0 -20px 0 var(--acid),0 -24px 0 var(--acid-hi),-4px -8px 0 var(--acid-hi),-8px -8px 0 var(--acid),-8px -12px 0 var(--acid),-8px -16px 0 var(--acid-hi),-12px -16px 0 var(--acid),4px -16px 0 var(--acid),8px -16px 0 var(--acid-hi),8px -20px 0 var(--acid),8px -24px 0 var(--acid-hi),12px -24px 0 var(--acid),4px -8px 0 var(--acid),8px -12px 0 var(--acid-hi);animation:bio-sway 5s steps(2,end) infinite alternate}
+@keyframes bio-sway{from{transform:translateY(0)}to{transform:translateY(-2px)}}
