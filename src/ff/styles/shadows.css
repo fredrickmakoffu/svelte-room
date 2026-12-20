@@ -48,7 +48,7 @@
   background: linear-gradient(180deg, var(--shade-2) 0 60%, var(--shade-3) 60% 100%);
 }
 .stage.shadows .plant::before { left: 40px; bottom: -6px; width: 132px; height: 14px; }
-.stage.shadows .cat::before { left: 14px; bottom: -2px; width: 236px; height: 16px; }
+.stage.shadows .cat::before { left: 11px; bottom: -2px; width: 189px; height: 14px; }
 .stage.shadows .guitar::before { left: 44px; bottom: 2px; width: 150px; height: 16px; }
 .stage.shadows .rug { box-shadow: 10px 9px 0 var(--shade-2); }
 

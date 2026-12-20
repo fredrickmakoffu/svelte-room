@@ -3,8 +3,8 @@
   import Toy from "./Toy.svelte";
   import { sfx } from "../lib/sfx.js";
 
-  export let x = 196;
-  export let y = 560;
+  export let x = 218;
+  export let y = 595;
 
   let el = null;
   let eye = { x: 0, y: 0 };
@@ -40,16 +40,18 @@
   }
 </script>
 
-<Toy bind:el {x} {y} w={220} h={176} className={"cat cat-toy" + (happy ? " happy" : "")} label={happy ? "cat — purrrrr" : "cat — pet gently"}
+<Toy bind:el {x} {y} w={176} h={141} className={"cat cat-toy" + (happy ? " happy" : "")} label={happy ? "cat — purrrrr" : "cat — pet gently"}
   on:click={() => { say += 1; sfx("meow"); }} on:pointermove={petMove} on:pointerout={() => (pet.lx = null)}>
-  <div class="cushion" /><div class="cat-tail" /><div class="cat-body" />
-  <div class="cat-head">
-    <div class="ear l" /><div class="ear r" />
-    <div class="eye l"><i style="transform:translate({eye.x}px,{eye.y}px)" /></div>
-    <div class="eye r"><i style="transform:translate({eye.x}px,{eye.y}px)" /></div>
-    <div class="nose" />
+  <div class="cat-inner">
+    <div class="cushion" /><div class="cat-tail" /><div class="cat-body" />
+    <div class="cat-head">
+      <div class="ear l" /><div class="ear r" />
+      <div class="eye l"><i style="transform:translate({eye.x}px,{eye.y}px)" /></div>
+      <div class="eye r"><i style="transform:translate({eye.x}px,{eye.y}px)" /></div>
+      <div class="nose" />
+    </div>
+    <div class="paw" style="left:70px" /><div class="paw" style="left:118px" />
+    {#each hearts as h (h.id)}<span class="heart" style="--x:{h.x}px" />{/each}
+    {#if say > 0}{#key say}<div class="bubble">mrrp!</div>{/key}{/if}
   </div>
-  <div class="paw" style="left:70px" /><div class="paw" style="left:118px" />
-  {#each hearts as h (h.id)}<span class="heart" style="--x:{h.x}px" />{/each}
-  {#if say > 0}{#key say}<div class="bubble">mrrp!</div>{/key}{/if}
 </Toy>
