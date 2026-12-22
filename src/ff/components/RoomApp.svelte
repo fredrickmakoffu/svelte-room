@@ -73,7 +73,14 @@
   function open(type, e, extra) {
     const r = e.currentTarget.getBoundingClientRect();
     hint = null;
-    modal = { type, origin: { x: r.left + r.width / 2, y: r.top + r.height / 2 }, ...extra };
+    modal = { type, origin: { x: r.left + r.width / 2, y: r.top + r.height / 2 }, trigger: e.currentTarget, ...extra };
+  }
+  // Closing returns focus to the object that opened the modal, so keyboard and
+  // screen-reader users land back on the shelf book instead of at the page top.
+  function closeModal() {
+    const t = modal && modal.trigger;
+    modal = null;
+    if (t && t.focus) t.focus({ preventScroll: true });
   }
   $: radio = $scRadio.playing;
   function toggleRadio() {
@@ -154,8 +161,8 @@
   {#if scene === "room"}
     <button class="chip sound" on:click={() => { muted = !muted; RoomAudio.setMuted(muted); muteRadio(muted); }} aria-pressed={!muted}>{muted ? "sound off" : "sound on ♪"}</button>
   {/if}
-  {#if modal && modal.type === "book"}<BookModal idx={modal.idx} origin={modal.origin} onClose={() => (modal = null)} />{/if}
-  {#if modal && modal.type === "sticky"}<StickyModal idx={modal.idx} origin={modal.origin} onClose={() => (modal = null)} data={stickies} toggle={toggleTask} />{/if}
-  {#if modal && modal.type === "photo"}<PhotoModal photo={modal.photo} origin={modal.origin} onClose={() => (modal = null)} />{/if}
-  {#if modal && modal.type === "tracks"}<TrackModal origin={modal.origin} onClose={() => (modal = null)} />{/if}
+  {#if modal && modal.type === "book"}<BookModal idx={modal.idx} origin={modal.origin} onClose={closeModal} />{/if}
+  {#if modal && modal.type === "sticky"}<StickyModal idx={modal.idx} origin={modal.origin} onClose={closeModal} data={stickies} toggle={toggleTask} />{/if}
+  {#if modal && modal.type === "photo"}<PhotoModal photo={modal.photo} origin={modal.origin} onClose={closeModal} />{/if}
+  {#if modal && modal.type === "tracks"}<TrackModal origin={modal.origin} onClose={closeModal} />{/if}
 </div>
