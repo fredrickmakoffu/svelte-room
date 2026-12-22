@@ -57,19 +57,20 @@ export function buildSpreads(b) {
   const spreads = [];
 
   if (b.kind === "work") {
+    const hl = b.highlights || b.points || [];
     spreads.push({
       left: {
         type: "cover",
         kicker: b.section || "Work",
         date: b.bookTitle || b.title || "",
-        title: b.role || b.tagline || "",
-        subtitle: b.company || "",
+        title: b.tagline || b.role || "",
+        subtitle: b.location || b.company || "",
         status: b.status || "",
-        meta: [b.employmentType, b.mode, b.location].filter(Boolean),
+        meta: [b.employmentType, b.mode].filter(Boolean),
         period: b.period || "",
         note: b.roleNote || "",
       },
-      right: { type: "text", heading: "The short version", body: b.summary || "", stack, links },
+      right: { type: "text", heading: "Summary", body: b.summary || "", stack, links, highlights: hl.slice(0, 3) },
     });
 
     const story = [];
@@ -86,8 +87,7 @@ export function buildSpreads(b) {
     });
     if (story.length) spreads.push(...pairPages(story));
 
-    const hl = b.highlights || b.points || [];
-    if (hl.length) spreads.push(...pairPages(bulletPages("Highlights", hl, 3)));
+    if (hl.length > 3) spreads.push(...pairPages(bulletPages("Highlights, continued", hl.slice(3), 3)));
   } else {
     spreads.push({
       left: {
@@ -99,7 +99,7 @@ export function buildSpreads(b) {
         status: b.status || "",
         meta: [],
       },
-      right: { type: "text", heading: "What it is", body: b.summary || "", stack, links },
+      right: { type: "text", heading: "Summary", body: b.summary || "", stack, links },
     });
     const items = b.points || [];
     if (items.length) spreads.push(...pairPages(bulletPages("Notes", items, 3)));

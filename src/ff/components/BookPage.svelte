@@ -18,9 +18,15 @@
     {#if p.heading}<div class="pg-h">{p.heading}</div>{/if}
     {#if p.body}<p class="pg-body">{p.body}</p>{/if}
     {#if p.stack && p.stack.length}
+      <div class="pg-h">Stack</div>
       <div class="pg-chips">{#each p.stack as s}<span class="pg-chip">{s}</span>{/each}</div>
     {/if}
+    {#if p.highlights && p.highlights.length}
+      <div class="pg-h">Highlights</div>
+      <ul class="pg-bullets">{#each p.highlights as it}<li>{it}</li>{/each}</ul>
+    {/if}
     {#if p.links && p.links.length}
+      <div class="pg-h">Links</div>
       <div class="pg-links">
         {#each p.links as l}
           {#if l.href}<a class="cbtn" href={l.href} target="_blank" rel="noreferrer">{l.label} ↗</a>{/if}

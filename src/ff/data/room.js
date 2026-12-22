@@ -29,7 +29,7 @@ function toWorkBook(w) {
     section: "Work",
     title: w.bookTitle || w.years || "",
     bookTitle: w.bookTitle || w.years || "",
-    tagline: w.role || w.tagline || "",
+    tagline: w.tagline || w.role || "",
     spine: w.spine || w.company || w.role,
     role: w.role,
     company: w.company,
